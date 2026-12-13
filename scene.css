@@ -1,0 +1,231 @@
+[data-stage-host], [data-stage-host] canvas.screen3 {pointer-events:none!important;overflow:hidden}
+[data-stage-host] canvas.screen3{width:100%!important;height:100%!important;display:block!important}
+dialog:not([data-stage-view]) [data-stage-host]{display:none}
+dialog[data-stage-view=personal] [data-v96-painted],dialog[data-stage-view=personal] .sk-prop>image,dialog[data-stage-view=personal] .sk-prop>ellipse,dialog[data-stage-view=personal] .du51-ground{opacity:0!important}
+dialog[data-stage-view=personal][data-stage-inspect] [data-v96-geometry]>:not([data-stage-host]),dialog[data-stage-view=personal][data-stage-inspect] [data-v101-label-layer]{opacity:0!important}
+.zyBadge{pointer-events:none!important;position:absolute;z-index:6;right:2.3%;bottom:17.7%;padding:.37em .75em;border:1px solid #e2c1855d;border-radius:2px;color:#efdfba;background:#192721c4;font:bold clamp(10px,.8vw,15px)/1.4 'Noto Serif CJK TC','Microsoft JhengHei',serif;letter-spacing:1px;box-shadow:0 2px 7px #26180940}
+dialog[data-stage-view=army] .zyBadge{bottom:1.6%;right:2.4%;background:transparent;border:0;color:#dbccaf;box-shadow:none}
+dialog[data-stage-view=army] .hx-map [data-squad91],dialog[data-stage-view=army] .hx-map [data-relief73],dialog[data-stage-view=army] .hx-map .hx-token>ellipse,dialog[data-stage-view=army] .hx-map [data-ink73=land-mid]{visibility:hidden!important}
+dialog[data-stage-view=army] .hx-map .hx-cell>polygon{stroke:#ffeecf45;stroke-width:1;fill:#28170204}
+dialog[data-stage-view=army] .hx-map .hx-cell.can-move>polygon{stroke:#9ff7db;stroke-width:1.15;stroke-dasharray:3 1;fill:#13887538}
+dialog[data-stage-view=army] .hx-map .hx-cell.can-attack>polygon{stroke:#ffb046;stroke-width:2.1;fill:#fb471a48}
+dialog[data-stage-view=army] .hx-map .hx-cell:is(.focus,.sel,:focus,:hover)>polygon{stroke:#fff5ae;stroke-width:2.41;fill:#fed0762c;stroke-dasharray:none}
+dialog[data-stage-view=army] .hx-map .hx-cell.sel>polygon{stroke:#fff0ab;stroke-width:2.59;fill:#fff6a129;stroke-dasharray:none}
+dialog[data-stage-view=army] .hx-map .hx-cell.can-attack:hover>polygon{stroke:#fff4da;stroke-width:2.9;fill:#f787323b}
+dialog[data-stage-view=army][data-stage-inspect] .hx-map>g:not([data-stage-host]){opacity:0!important}
+dialog[data-stage-view=army] .hx-map .hx91-select{fill:none!important;stroke-width:1.1;stroke:#ffe38f}
+dialog[data-stage-view=army] .hx-map .hx-token.spent{opacity:.86}
+dialog[data-stage-view=army] .hx-map .hx-token .hx91-bars{filter:drop-shadow(0px 1px 2px #2012089e)}
+dialog[data-stage-view=army] .hx-map .hx91-banner text{font-weight:800}
+
+dialog[data-stage-view=hill] .l44-piece > image,dialog[data-stage-view=hill] .l44-piece .l44-shadow,dialog[data-stage-view=hill] .l44-depth{display:none!important}
+dialog[data-stage-view=hill] .l44-cell .l44-face{fill:#24170a0e;stroke:#eed499a1}
+dialog[data-stage-view=hill] .l44-cell:is(.current,:hover,:focus) .l44-face{stroke:#ffe494;stroke-width:2.4;fill:#ffd05a3b}
+dialog[data-stage-view=hill] .l44-cell.move .l44-face{stroke:#a7ffda;fill:#07998c33}
+dialog[data-stage-view=hill] .l44-cell.strike .l44-face{stroke:#ff9843;fill:#fa461c49}
+dialog[data-stage-view=hill] .l44-cell.risk .l44-face{stroke-dasharray:5 2}
+dialog[data-stage-view=hill] .l44-cell.wet .l44-face{stroke:#99cde5}
+dialog[data-stage-view=hill] :is(.l44-coord,.l44-special,.l44-name){fill:#fff1cc;paint-order:stroke;stroke:#271a10;stroke-width:2px}
+dialog[data-stage-view=fleet] .n43-map .n43-cell polygon{fill:#122d392e;stroke:#92c7c999}
+dialog[data-stage-view=fleet] .n43-map .n43-can polygon{stroke:#a1ffdb;stroke-width:1.8;fill:#0c837039}
+dialog[data-stage-view=fleet] .n43-map .n43-threat polygon{stroke:#ff895a;stroke-dasharray:3 2}
+dialog[data-stage-view=fleet] .n43-map .n43-cell:is(.n43-selected,:hover,:focus) polygon{stroke:#ffe58a;stroke-width:2.25;fill:#fff49927}
+dialog[data-stage-view=fleet] .n43-map .n43-cables+g :is(path,ellipse){display:none!important}
+dialog[data-stage-view=fleet] .n43-map .n43-mark{fill:#fff4ce;paint-order:stroke;stroke:#102b33;stroke-width:2px}
+dialog[data-stage-view=fleet] .n43-map .n43-cables+g>g:not([data-ship-at51]){display:none!important}
+dialog[data-stage-view=fleet] .n43-map [data-ink73]{display:none!important}
+dialog[data-stage-view=fleet] .n43-map .n43-cables{stroke:#fde098;opacity:.91}
+dialog[data-stage-view=fleet] .n43-map [data-naval-layer] text{paint-order:stroke;stroke:#182b33;stroke-width:2px}
+dialog:is([data-stage-view=fleet],[data-stage-view=hill]) .zyBadge{bottom:auto;top:2%;right:20.5%;background:#13201c8f}
+dialog[data-stage-inspect] :is(.l44-map,.n43-map)>g{opacity:0!important}
+
+
+html[data-zy-practice] #app{visibility:hidden}
+#zyPractice{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:auto;color:#f7edd6;background:linear-gradient(125deg,rgba(12,25,24,.68),rgba(11,26,26,.3) 50%,#131918b5),url(./art/skin49/river-crossing.webp) center 52% / cover;font:clamp(13px,1.02vw,19px)/1.42 "Songti TC","Noto Serif CJK TC","PMingLiU","Microsoft JhengHei",serif;isolation:isolate}
+#zyPractice *{box-sizing:border-box}
+#zyPractice::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0b191ae3,transparent 32%,#121c19a6 73%,#0c1818f2)}
+#zyPractice.in-battle .zp-inner{display:none}
+#zyPractice .zp-inner{width:min(91.5vw,156vh,1980px);height:min(91vh,59vw,1210px);min-height:490px;display:grid;grid-template-rows:14% 1fr 9%;gap:1.8%;margin:auto}
+#zyPractice :is(header,footer){display:flex;align-items:center;gap:1.7em;color:#efdebe;letter-spacing:.09em;text-shadow:1px 2px 4px #121d19}
+#zyPractice header img{height:89%;max-width:32%;object-fit:contain;filter:brightness(1.3) drop-shadow(0 4px 6px #090e0dd9)}
+#zyPractice h1{color:#fff6df;font-weight:bold;line-height:1.3;font-family:inherit;font-size:2em;margin:0;border-left:1px solid #d0b987bd;padding-left:.87em;letter-spacing:.21em}
+#zyPractice header a{margin-left:auto;padding:.65em 1.3em;white-space:nowrap;border:1px solid #d0bc88a3;color:inherit;text-decoration:none;background:#0c212095;font-size:.94em}
+#zyPractice .zp-grid{display:grid;grid-template:1fr 1fr/repeat(3,1fr);gap:1.55vh 1vw}
+#zyPractice article{position:relative;isolation:isolate;display:flex;align-items:flex-end;border:1px solid #cfb379a8;background:#1c2726;box-shadow:0 6px 15px #07161a87;overflow:hidden}
+#zyPractice article:before,#zyPractice article:after{content:"";position:absolute;inset:0;z-index:-1;background:var(--pic) center / cover;transition:transform .52s}
+#zyPractice article:after{background:linear-gradient(5deg,#091516fa 1%,#0a1616d6 22%,#0c161579 40%,transparent 67%),linear-gradient(100deg,#2a23183d,transparent)}
+#zyPractice article:is(:focus-within,:hover)::before{transform:scale(1.065)}
+#zyPractice article:is(:focus-within,:hover){border-color:#ffe7b1;outline:2px solid #f2cd826b;outline-offset:2px}
+#zyPractice .zp-rank{position:absolute;left:5.4%;top:0;padding:.65em .45em .56em;color:#ffe7b6;background:#823321ed;box-shadow:0 2px 8px #2a141988;outline:1px solid #e2c28e87;outline-offset:-4px}
+#zyPractice .zp-caption{padding:5.3%;width:100%;text-shadow:0 2px 4px #101716}
+#zyPractice small{font:inherit;letter-spacing:.24em;font-size:.82em;color:#f8d798}
+#zyPractice strong{display:block;letter-spacing:.16em;font-size:2em;color:#fff4dc;line-height:1.53}
+#zyPractice p{padding:0;margin:0;letter-spacing:.04em;font-size:.95em;color:#dfdfd1}
+#zyPractice button{border:0;box-shadow:none;background:none;min-height:0;height:auto;width:auto;border-radius:0;font:inherit;letter-spacing:.07em;cursor:pointer;color:#ffe5ac}
+#zyPractice article>button{position:absolute;inset:0;display:block;padding:0;width:100%}
+#zyPractice article>button span{position:absolute;right:5%;bottom:25%;opacity:0;transition:opacity .23s}
+#zyPractice article>button:is(:hover,:focus-visible) span{opacity:1}
+#zyPractice .zp-fleet{position:absolute;right:5%;bottom:22%;display:grid;gap:.42em}
+#zyPractice .zp-fleet button{border:1px solid #e0bf899c;color:#fae9c7;background-color:#132523de;padding:.4em .78em;font-size:.92em}
+#zyPractice :is(.zp-fleet button,header a):is(:hover,:focus-visible){background:#90402d;color:#ffedc2;border-color:#f0c88e}
+#zyPractice footer{justify-content:space-between;font-size:.97em;letter-spacing:.05em}
+#zyPractice kbd{padding:.15em .56em;border:1px solid #dcb68292;color:#f5d6a2;background-color:#152625;font:inherit}
+@media(max-aspect-ratio:6/5),(max-width:840px){
+ #zyPractice .zp-inner{display:block;width:92vw;height:fit-content;min-height:0}
+ #zyPractice .zp-grid{grid-template:repeat(3,minmax(215px,22vh))/repeat(2,1fr);gap:12px}
+ #zyPractice :is(header,footer){min-height:76px;gap:12px;flex-wrap:wrap}
+ #zyPractice header span{display:none}
+ #zyPractice header img{width:145px;height:auto}
+ #zyPractice .zp-fleet{top:6%;bottom:auto}
+ #zyPractice p{font-size:12px}
+}
+@media(max-width:580px){
+ #zyPractice .zp-grid{grid-template:repeat(6,215px)/1fr}
+ #zyPractice header img{display:none}
+}
+
+
+.zyParts{position:fixed;z-index:2147483646;top:1rem;left:50%;transform:translateX(-50%);box-shadow:0 3px 30px #0009;background:#2b211b;border:1px solid #d9b981;padding:1.1em 1.3em;color:#fce7c6;font:16px/1.7 "Microsoft JhengHei",serif;width:max-content;max-width:94vw}
+.zyParts button{font:inherit;color:#ffe1b3;background:#803d28;border:1px solid #cca564;padding:.2em .72em;cursor:pointer;margin-left:1.1em}
+
+
+/* R2 • The strategic atlas */
+.world40[data-r2] .map40-land{filter:contrast(1.09) saturate(1.36)}
+.world40[data-r2] .map40-markers{z-index:5}
+.world40[data-r2] .map40-vector84{opacity:.56}
+.world40[data-r2] .r2war,.world40[data-r2] .r2points{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.world40[data-r2] .r2points{z-index:8}
+.world40[data-r2] .map40-city .map90-medallion{opacity:0!important;width:calc(67px * var(--scale40));height:calc(49px * var(--scale40));transform:translate(-50%,-65%);pointer-events:auto}
+.world40[data-r2] .map40-city :is(.map40-standard,.map50-lord),.world40[data-r2] .map40-city::before{display:none!important}
+#app .world40[data-r2] .map40-city button.map90-plaque{
+ top:clamp(12px,calc(24px * var(--scale40)),39px)!important;left:0!important;transform:translateX(-50%)!important;
+ writing-mode:horizontal-tb;flex-direction:row;min-width:0;min-height:0;line-height:1.2;
+ height:auto;padding:.28em .75em .29em;gap:.49em;letter-spacing:.09em;border:1px solid #eed0a2b5;
+ border-radius:2px;font:700 clamp(13px,1vw,20px)/1.25 'Noto Serif CJK TC','Microsoft JhengHei',serif;
+ color:#fff4d4;background:linear-gradient(95deg,#1c2c2b,#172a28f1);box-shadow:0 3px 6px #39261380, inset 0 0 0 2px #0c1a19;text-shadow:0 1px 2px black}
+#app .world40[data-r2] .map40-city button.map90-plaque:is([data-here=true],[data-selected=true],:hover){background:#704120;border-color:#ffe2a0}
+#app .world40[data-r2] .map90-plaque .map40-seal{display:block;font-size:.85em;min-width:1.5em;border:1px solid #d3bf86;color:#fff6d4;line-height:1.3;background-color:var(--flag40)}
+#app .world40[data-r2] .map90-plaque .map40-status:not(:empty){font-size:.7em;padding:.13em .3em;border-top:0;border-left:1px solid #d4b78599}
+#app .world40[data-r2][data-r2zoom=far] .map40-city button.map90-plaque{font-size:12px;top:8px!important;padding:2px 5px}
+#app .world40[data-r2][data-r2zoom=far] button.map90-plaque :is(.map40-status,.map40-seal){display:none}
+.r2dot{width:6px;height:6px;position:absolute;border:1px solid #ffdaaa;border-radius:8px;background:#dd311e;box-shadow:0 0 5px #761917;transform:translate(-50%,-50%)}
+.r2dock,.r2points,.r2nav,.r2titlebar{font:clamp(13px,1.02vw,19px)/1.55 'Noto Serif CJK TC','PMingLiU','Microsoft JhengHei',serif;letter-spacing:.05em;color:#fff4d5}
+.r2dock{position:absolute;z-index:16;top:calc(10.2vh + 10px);left:1.75vw;cursor:default;width:clamp(250px,19.6vw,380px);pointer-events:none}
+.r2dock :is(button,.r2intel),.r2points button.r2token,.r2nav button{pointer-events:auto;box-sizing:border-box}
+.r2switch{display:flex;gap:5px}
+#app .r2dock button,#app .r2points button.r2token,.r2nav button{font:inherit;font-weight:600;cursor:pointer;background:#172d29f2;color:#f8e7bf;border:1px solid #be9d67;
+ min-height:0;min-width:0;width:auto;height:auto;line-height:1.3;letter-spacing:.09em;padding:.48em .91em;border-radius:2px;box-shadow:0 3px 7px #1b160d55}
+#app .r2dock button.r2title,#app .r2points button.r2token{background:linear-gradient(110deg,#641b13,#953720 60%,#52231a);border-color:#ffce85;color:#ffecbd}
+#app .r2points button.r2token{white-space:nowrap;position:absolute;transform:translate(-50%,0);font-size:.92em;outline:1px solid #c98b57a8;outline-offset:-4px;box-shadow:0 2px 7px #341209bc;font-weight:700}
+#app .r2points button.r2token[data-distant="1"]{font-size:11px;padding:4px 8px}
+#app .r2dock .r2next{font-size:.89em;background:#172824e6}
+.r2intel{position:relative;margin:.55em 0;padding:.96em 1.04em 1.12em;text-align:left;color:#ece0c1;
+ background:linear-gradient(115deg,#142c28fb,#172821ed);border:1px solid #c9a874;outline:1px solid #af946251;outline-offset:-5px;box-shadow:0 9px 21px #13201bc4;
+ max-height:69vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#a98850 #122823}
+.r2intel .r2line,.r2intel .r2strength{display:flex;align-items:center;justify-content:space-between;color:#e5c183;font-size:.88em}
+.r2intel .r2strength>strong:first-child{color:#8de1cf}
+.r2intel .r2strength>strong:last-child{color:#ff9673}
+.r2intel .r2ratio{height:5px;margin:5px 0 1em;background:#c86442}
+.r2intel .r2ratio i{background:#53bda7;display:block;height:100%}
+#app .r2intel .r2line button.r2dismiss{border:0;padding:0 .4em;color:#ecd09a;background:none;font-size:1.25em}
+.r2intel h3{font-weight:600;letter-spacing:.12em;font-size:1.4em;color:#ffe8b2;line-height:1.45;margin:.31em 0}
+.r2intel p{margin:.5em 0;font-size:.93em;color:#dfdcce;line-height:1.56;white-space:normal}
+.r2intel p.r2red{color:#ffb193;font-size:.88em;margin:0 0 1.2em}
+.r2intel p.r2via{color:#b6e3d4;margin:.7em 0}
+.r2actions{display:grid;grid-template-columns:1fr 1fr;gap:.42em;margin-top:1em}
+#app .r2actions button{font-size:.91em;padding:.64em .13em}
+#app .r2actions button.r2go{grid-column:1/-1;background:linear-gradient(95deg,#d4b27a,#ffe0a5,#ceac71);color:#27302a;font-weight:800;font-size:1.06em}
+#app .r2intel .r2more button{border:0;padding:.42em .1em;font-size:.88em;font-weight:500;box-shadow:none;color:#dabe89;margin-top:.48em;background:transparent}
+#app :is(.r2dock,.r2points) button:is(:focus-visible,:hover),.r2nav button:is(:hover,:focus-visible){outline:2px solid #ffe197;outline-offset:1px;filter:brightness(1.24)}
+.r2notice{padding:.61em 1em;color:#5b3017;background:#dbbe8969;border-left:3px solid #9b482b;line-height:1.5;margin-bottom:.5em;font-size:.93em}
+.r2notice span{display:block}
+
+
+/* The map and orders share the same viewport and coordinates. */
+html body dialog.hx-v10-dialog[data-war-map]{
+ --slate:linear-gradient(113deg,#102925f7,#203a34f7 70%,#1b2a25fa);
+ --trim:1px solid #cbad74ad;
+ --gold:#fce5b2;
+ position:fixed!important;inset:0!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;
+ width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;
+ background:#345754!important;overflow:hidden!important;isolation:isolate;transform:none!important;border-radius:0!important
+}
+dialog[data-war-map] .r2warview,dialog[data-war-map] .r2warview>:is(.r2terrain,.r2marchers){position:absolute;inset:0;margin:0;width:100%;height:100%;overflow:hidden;touch-action:none;user-select:none;cursor:grab}
+dialog[data-war-map] .r2warview{z-index:0}
+dialog[data-war-map] .r2warview:active{cursor:grabbing}
+dialog[data-war-map] .r2warview>:is(.r2terrain,.r2marchers){pointer-events:none}
+html body dialog.hx-v10-dialog[data-war-map] .r2warview>svg.hx-map{
+ position:absolute!important;inset:auto!important;left:var(--tx)!important;top:var(--ty)!important;width:var(--tw)!important;height:var(--th)!important;
+ max-height:none!important;max-width:none!important;min-height:0!important;min-width:0!important;display:block!important;opacity:1!important;transform:none!important;
+ padding:0!important;box-sizing:border-box!important;outline:0!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;margin:0!important;z-index:1;pointer-events:auto;filter:none!important;touch-action:none
+}
+dialog[data-war-map] .hx-map>:is(rect,g):has(~[data-stage-host]),dialog[data-war-map] .hx-map>.hx-map-edge{display:none!important}
+dialog[data-war-map]:not([data-stage-inspect]) .hx-map canvas.screen3{mask-image:linear-gradient(to right,transparent,#000b 3.6%,#000 9%,#000 90%,#000b 96.2%,transparent),linear-gradient(to bottom,transparent,#000b 7.3%,#000 20%,#000 80%,#000b 92%,transparent);mask-composite:intersect}
+html body dialog.hx-v10-dialog[data-war-map] :is(.hx-board-shell,.hx-board-shell main,.hx-board-col){
+ display:block!important;position:static!important;padding:0!important;overflow:visible!important;background:none!important;box-shadow:none!important;
+ width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;border:none!important;pointer-events:none!important;transform:none!important;filter:none!important
+}
+dialog[data-war-map] .hx-board-shell::after,dialog[data-war-map] .hx-board-shell::before,dialog[data-war-map] .hx-board-col::before,dialog[data-war-map] .hx-board-col::after,dialog[data-war-map]::before,dialog[data-war-map]::after{display:none!important}
+html body dialog.hx-v10-dialog[data-war-map] :is(.hx-board-shell>header,.hx-board-shell aside,.hx-board-col>.hx-strip,.hx-board-col>.hx-key,.hx-board-col>.hx-orders,.hx-board-col>.pc109-baseline,.hx-board-shell .hx91-rail,.r2nav){
+ z-index:4!important;position:absolute!important;pointer-events:auto!important;background:var(--slate)!important;
+ border:var(--trim)!important;box-shadow:0 5px 17px #101d2380,inset 0 0 0 2px #18211d,inset 0 0 0 3px #cead6844!important;
+ margin:0!important;max-height:none!important;min-height:0!important;box-sizing:border-box;max-width:none!important;border-radius:3px!important
+}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header{left:1.35%!important;right:1.35%!important;top:1.9%!important;height:7%!important;width:auto!important;padding:0 1.2vw!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell main>aside{top:10.2%!important;bottom:8.6%!important;right:1.35%!important;width:20.95%!important;height:auto!important;display:flex!important;flex-direction:column!important;overflow:auto!important;padding:1vw!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>:is(.hx-strip,.hx-key,.hx-orders,.pc109-baseline){left:1.35%!important;width:75.25%!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-strip{top:10.2%!important;height:5.75%!important; padding:0 1.3vw!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.pc109-baseline{top:16.15%!important;height:auto!important;max-height:4.7vh!important;overflow:auto}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-key{bottom:9.45%!important;height:5%!important;padding:0 1vw!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-orders{bottom:1.9%!important;height:7%!important;padding:0 1vw!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell .hx91-rail{display:none!important;top:23%!important;width:18%!important;max-height:59%!important;height:auto!important;left:1.6%!important;overflow:auto!important;padding:1vw!important;z-index:8!important}
+html body dialog.hx-v10-dialog[data-war-map][data-army-info="1"] .hx-board-shell .hx91-rail{display:flex!important}
+html body dialog.hx-v10-dialog[data-war-map] .hx-curtain{pointer-events:auto!important;z-index:35!important}
+html body dialog.hx-v10-dialog[data-war-map] .r2nav{left:39%;transform:translateX(-50%);top:17.55%;padding:4px 7px;display:flex;align-items:center;gap:.45vw;white-space:nowrap;color:var(--gold);font:600 clamp(12px,1.02vw,22px)/1.4 'Noto Serif CJK TC','Microsoft JhengHei',serif}
+html body dialog.hx-v10-dialog[data-war-map] .r2nav b{margin-right:.6vw;letter-spacing:.13em}
+dialog[data-war-map] .r2seal{background:#832b19;border:1px solid #c28f5d;color:#fff2bf;padding:.29em .44em}
+html body dialog.hx-v10-dialog[data-war-map] :is(.r2nav button,.r2inset){display:inline-block;cursor:pointer;background:#142823;line-height:1.3;font:inherit;border-radius:2px;border:1px solid #b6a06d96;padding:.26em .59em;min-height:0;color:#ffe6b7;width:auto!important;height:auto!important}
+dialog[data-war-map] .r2scale{min-width:3em;text-align:center;font-size:.92em}
+html body dialog.hx-v10-dialog[data-war-map] .r2nav button:is(:hover,[aria-expanded=true]),html body dialog.hx-v10-dialog[data-war-map] .r2nav button.r2return{background:#e8c488;color:#1c211e}
+html body dialog.hx-v10-dialog[data-war-map] .r2inset{position:absolute;z-index:3;transform:translate(-50%,80%);background:#8b3019;color:#ffe1a4;font-size:clamp(12px,1vw,20px)}
+dialog[data-war-map] .r2warview:not([data-wide="1"]) .r2inset{display:none!important}
+dialog[data-war-map] .r2warview[data-wide="1"] svg.hx-map{filter:drop-shadow(0 0 4px #ffe0ae)!important}
+dialog[data-war-map] .r2warview[data-wide="1"] .hx-map>g{opacity:.3}
+html body dialog.hx-v10-dialog[data-war-map][data-stage-inspect] .r2warview{z-index:18;background:#121b17;pointer-events:none}
+html body dialog.hx-v10-dialog[data-war-map][data-stage-inspect] .r2terrain,dialog[data-war-map][data-stage-inspect] .r2marchers{opacity:.22}
+dialog[data-war-map] .zyBadge{z-index:24!important;pointer-events:none}
+@media (max-height:720px){html body dialog.hx-v10-dialog[data-war-map] .r2nav{font-size:12px;top:16.8%;padding:2px 5px}}
+
+
+.r2warview{--tx:0;--ty:0;--tw:100%;--th:100%}
+dialog[data-war-map] .r2warview>.r2squads{width:100%!important;height:100%!important;position:absolute;inset:0;pointer-events:none;z-index:0}
+dialog[data-war-map] .r2warview>.r2squads[hidden]{display:none!important}
+dialog[data-war-map] .r2warview>.hx-map .r2flag text,dialog[data-war-map] .r2warview>.hx-map .r2groundkey{font:700 13px 'Noto Serif CJK TC','Microsoft JhengHei',serif;fill:#fff1c3;text-anchor:middle;stroke:none}
+dialog[data-war-map] .r2warview>.hx-map .r2flag.spent{opacity:.82}
+dialog[data-war-map] .r2warview>.hx-map .r2names{pointer-events:none}
+dialog[data-war-map] .r2warview>.hx-map .r2groundkey{stroke:#212d23;stroke-width:3px;paint-order:stroke fill}
+dialog[data-war-map] .r2warview>.hx-map .r2pip{fill:#c2ffdd;stroke:#236251;stroke-width:1px;pointer-events:none}
+dialog[data-war-map] .r2warview>.hx-map .r2target text{font:900 13px 'Noto Serif CJK TC',serif;text-anchor:middle;fill:#462917}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell:not(.can-move,.can-attack,.focus,.sel,:hover)>polygon{fill:var(--wash)!important;stroke:#fbeecf41!important;stroke-width:.98}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell.r2goal>polygon{fill:#e5b85533!important;stroke:#ffde6b!important;stroke-width:2.6!important}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell.can-move>polygon{fill:#1a705352;stroke:#d1ffe1d9;stroke-width:1.38}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell.can-attack>polygon{fill:#e4472859;stroke:#ffb366;stroke-width:2.6}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell:not(.can-move,.can-attack){cursor:grab}
+dialog[data-war-map] .r2warview>.hx-map .hx-cell:is(.can-move,.can-attack){cursor:pointer}
+dialog[data-war-map][data-stage-inspect] .r2warview>.r2terrain{opacity:1!important}
+dialog[data-war-map] .r2warview[data-wide="1"] .hx-map>.r2names{opacity:1}
+html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.pc109-baseline{display:none!important}
+html body dialog.hx-v10-dialog[data-war-map] .r2nav{z-index:7!important}
+
+dialog[data-war-map] aside.cp64-note,body:has(dialog[data-war-map])>.cp64-note{display:none!important}
+dialog[data-war-map] .hx-board-shell .hx91-rail{pointer-events:auto!important;flex-direction:column;gap:.58vh}
+dialog[data-war-map] .hx91-rail .pc109-contract{position:relative!important;display:block!important;left:0!important;top:0!important;color:#fce1aa}
+dialog[data-war-map] .hx91-rail .hx-contract22{position:static!important;width:100%!important;max-height:34vh;overflow:auto}
+dialog[data-war-map] .hx91-rail .pc109-contract summary{padding:5px 9px;color:#ffe9b7!important;background:#162f2d;border:1px solid #ceb174;cursor:pointer}
+dialog[data-war-map][data-stage-inspect] .r2warview .hx-map{visibility:hidden!important}
+dialog[data-war-map] .r2warview .r2flag text{font-family:"Microsoft JhengHei","Noto Serif CJK TC",serif!important}
+dialog[data-war-map] .zyBadge{padding:.4em .75em!important;color:#ffe5ab!important;box-shadow:0 2px 11px #15110d40!important;background:#112521dd!important;right:1.5%!important;bottom:2.4%!important}
+.r2intel p.r2near{color:#eeb994;font-size:.84em;line-height:1.68}
+.r2intel .r2strength{margin-top:.5rem}
+dialog[data-war-map] .r2warview[data-wide="1"] .r2flag{display:none}
+dialog[data-war-map] .r2warview[data-wide="1"] .r2inset{transform:translate(-50%,-130%)!important;color:#ffe6bc!important;background:#842b1bee!important}
