@@ -1,0 +1,50 @@
+#app #map-info .route49-card[data-route-desk]{
+ background:linear-gradient(135deg,#18363af5,#091c21fa);color:#f8e7c4;
+ border:1px solid #9f8052;box-shadow:0 12px 42px #0008;
+}
+#app #map-info .route49-card[data-route-desk] .route49-heading{
+ background:#15383b;color:#f8e7c4;border-bottom-color:#9f8052;
+}
+#app .route49-card[data-route-desk] .route49-heading :is(.kicker,h3){color:#f0d49b}
+#app .route144-ways{display:grid;gap:8px}
+#app #map-info .route49-card[data-route-desk] .route144-ways .actions .command{
+ background:#203c3e;color:#ffe6b8;border-color:#a08b62;min-height:43px;padding:6px 9px;box-shadow:none;
+}
+#app #map-info .route49-card[data-route-desk] .route144-ways .actions .command:not(:disabled):is(:hover,:focus-visible){
+ background:#355858;color:#fff0cc;
+}
+#app #map-info .route49-card[data-route-desk] .route144-ways .actions .command :is(b,small){color:inherit;margin-block:2px}
+#app #map-info .route49-card[data-route-desk] .route144-ways :is(.p121-micro,.route-warning-v25,.journey85-route-note){color:#e5d7b9;background:#10282a}
+#app .route144-details>summary{padding:8px 9px;cursor:pointer;border:1px solid #9f8052;color:#eddbab;margin-top:9px}
+#app .route144-details>summary:focus-visible{outline:2px solid #f8d889}
+#app .route144-extra{background:#f2e4c7;color:#29271e;padding:8px}
+@media(max-width:780px){
+ #app #map-info .route49-card[data-route-desk] .route49-content{max-height:48dvh;overflow:auto}
+}
+
+#app .route144-diversion{margin:0;padding:7px 9px;border-inline-start:3px solid #df9d65;background:#553a28;color:#fff0cf}
+
+#app .route144-ways>.r2notice{margin:0;padding:7px 9px;border-inline-start:3px solid #df9d65;background:#523727;color:#fff1d6}
+#app .route144-confirm:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:6px;padding:9px;background:#122729;border:1px solid #bd9b5e}
+#app .route144-confirm p{margin:0;grid-column:1/-1}
+#app .route144-confirm strong{color:#f8d895}
+#app .route144-confirm button{font-size:.8rem;min-height:32px;padding:4px 8px}
+
+#app .route144-figures{display:flex;gap:.4rem;flex-wrap:wrap;margin:3px 0;color:#f7e3af}
+#app .route144-figures span{background:#11282a;border:1px solid #96825a;padding:.14em .5em;white-space:nowrap;line-height:1.3}
+#app .route144-risk{display:block;color:#d6dcd1;line-height:1.45}
+#app .route144-ways>.r2notice span{display:block;margin-top:.25em;line-height:1.4}
+
+/* The route sheet already shows the same costs and blockers inline. */
+body:has(.route49-card[data-route-desk]) :is(.cp64-note,.p121-hover){display:none}
+@media(max-width:600px){
+ #app[data-screen=world] .game.shell64[data-mode=world] .stage #map-info:has(.route49-card[data-route-desk]){
+  inset:clamp(120px,16.5vh,130px) 8px auto;
+  width:auto;max-width:none;max-height:min(55dvh,calc(100dvh - 300px));
+ }
+ #app #map-info .route49-card[data-route-desk] .route49-content{max-height:none;padding:.52em .65em}
+ #app .route144-ways{gap:5px}
+ #app #map-info .route49-card[data-route-desk] .route144-ways .actions .command{padding:5px 7px}
+ #app .route144-figures{margin:2px 0}
+ #app #map-info .route49-card[data-route-desk] .journey85-route-note{font-size:12px;line-height:1.38;margin:3px 0 5px}
+}
