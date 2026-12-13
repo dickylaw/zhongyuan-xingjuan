@@ -1,0 +1,154 @@
+/* V147 staging: only secondary native surfaces. Keep original exit handlers,
+   weights, disclosures and save data. Shared tones follow V146's battle book. */
+:is(.ob88,.r127-stage[data-r127-scene=review],.dx8-stage:has(.r129-bond),.pc140-ledger,.pc139-desk){
+ --s147-ink:#1c332b;--s147-paper:#f4e8c9;--s147-soft:#d9cba8;
+ --s147-brass:#b99560;--s147-gold:#efcf95;
+ --s147-panel:linear-gradient(148deg,#2a4439f6,#152b24fa);
+ --s147-trim:inset 0 0 0 2px #172b23,inset 0 0 0 3px #c3a36a42;
+}
+#dialogs .dialog.ob88-dialog{
+ width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 26px);
+ border:1px solid #c9a96e;background:#21382f;color:#f5e8c5;overflow:auto;
+}
+#dialogs .ob88{background:var(--s147-panel);color:var(--s147-paper);box-shadow:var(--s147-trim)}
+#dialogs .ob88>header{
+ background:linear-gradient(108deg,#203a30,#2b463b 55%,#263b31);
+ color:var(--s147-paper);border-bottom:1px solid var(--s147-brass);
+}
+#dialogs .ob88 h2,#dialogs .ob88-award strong,#dialogs .ob88-clock strong{color:var(--s147-gold)}
+#dialogs .ob88 :is(.ob88-clock,.ob88-award){
+ border-color:var(--s147-brass);color:var(--s147-paper);background:#274239;
+}
+#dialogs .r127-stage[data-r127-scene=review] :is(.r122-place,.r122-voice,.r122-options),
+#dialogs .dx8-stage:has(.r129-bond) :is(.r129-bond,.dx8-speech [data-s64-panel]){
+ color:var(--s147-paper);border-color:var(--s147-brass);
+ background-color:#1b3028f0;
+}
+#dialogs .r127-stage[data-r127-scene=review] :is(.r122-place h2,.r122-voice strong),
+#dialogs .dx8-stage:has(.r129-bond) .r129-bond b{color:var(--s147-gold)}
+#dialogs .dx8-stage:has(.r129-bond) .r129-bond small{color:var(--s147-soft)}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139]){
+ color:var(--s147-paper);background:var(--s147-panel);border:1px solid var(--s147-brass);
+ box-shadow:var(--s147-trim);min-width:0;
+}
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk)>summary{
+ color:var(--s147-paper);white-space:normal;min-width:0;
+ padding:.58rem .74rem;
+}
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk)>summary :is(strong,span),
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk) article h4{
+ color:var(--s147-gold);
+}
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk)>summary small{color:var(--s147-soft)}
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk) .life134-inner article{
+ min-width:0;background:#21382e;color:var(--s147-paper);border:1px solid #a989516e;border-radius:4px;
+}
+:is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk) :is(article p,article small){
+ color:var(--s147-paper);overflow-wrap:anywhere;
+}
+:is(#app,#dialogs) :is(.ob88,.r127-stage[data-r127-scene=review],.pc140-ledger,.pc139-desk) button:not([disabled]){
+ border-color:var(--s147-brass);background-color:#314c41;color:var(--s147-paper);
+}
+:is(#app,#dialogs) :is(.ob88,.r127-stage[data-r127-scene=review],.pc140-ledger,.pc139-desk) button.gold:not([disabled]){
+ background:#e5c58b;color:#213a30;font-weight:750;
+}
+:is(#app,#dialogs) :is(.ob88,.r127-stage[data-r127-scene=review],.pc140-ledger,.pc139-desk) :is(button,summary):focus-visible{
+ outline:2px solid #ffe1a3;outline-offset:2px;
+}
+@media(max-width:600px){
+ #dialogs .dialog.ob88-dialog{width:calc(100vw - 14px);max-height:calc(100dvh - 18px)}
+ #dialogs .ob88 .ob88-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #dialogs .ob88 .ob88-award{min-width:0;overflow-wrap:anywhere}
+ :is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk) .life134-inner{
+  grid-template-columns:minmax(0,1fr);min-width:0;
+ }
+ :is(#app,#dialogs) :is(.pc140-ledger,.pc139-desk) nav{
+  display:flex;flex-wrap:wrap;gap:6px;
+ }
+}
+/* The inn's native reply screen is distinct from its ledger copy. */
+#app .r122-front[data-r122-site=inn][data-r123=receipt] :is(.r122-voice,.r122-options){
+ border-color:#b99560;color:#f4e8c9;background-color:#1b3028f0;
+}
+#app .r122-front[data-r122-site=inn][data-r123=receipt] .r122-voice strong{color:#efcf95}
+
+/* One title, one reading column and a clear next action. Original controls remain native. */
+#dialogs .ob88-dialog .ob88>header>div{min-width:0}
+#dialogs .ob88-dialog .ob88 :is(h2,p,dd,.ob88-caption){overflow-wrap:anywhere}
+#dialogs .ob88-dialog .ob88 dl{display:grid;gap:.38rem}
+#dialogs .ob88-dialog .ob88 dl>div{display:grid;grid-template-columns:3em minmax(0,1fr);gap:.45rem}
+#dialogs .ob88-dialog .ob88 dl dt{color:var(--s147-gold)}
+#dialogs .ob88-dialog .ob88 dl dd{margin:0}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])>summary{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem .55rem;align-items:center;
+}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])>summary>*{min-width:0;overflow-wrap:anywhere}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])>summary small{grid-column:1}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])>summary strong{grid-column:1}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])>summary::after{
+ content:"＋";grid-column:2;grid-row:1 / span 2;color:var(--s147-gold);justify-self:end;
+}
+:is(#app,#dialogs) :is(.pc140-ledger[data-pc140],.pc139-desk[data-pc139])[open]>summary::after{content:"−"}
+#dialogs .dx8-stage:has(.r129-bond) .r129-bond small{line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+#dialogs .r127-stage[data-r127-scene=review] :is(.r122-place,.r122-options,.r122-voice){min-width:0}
+#app .r122-front[data-r122-site=inn] .r122-options button:focus-visible,
+#dialogs .dx8-stage:has(.r129-bond) button:focus-visible{outline:2px solid #ffe1a3;outline-offset:2px}
+@media(max-width:600px){
+ #dialogs .ob88-dialog .ob88>header{gap:.4rem}
+ #dialogs .ob88-dialog .ob88>header>b{flex:none}
+ #dialogs .ob88-dialog .ob88 dl>div{grid-template-columns:2.4em minmax(0,1fr)}
+ :is(#app,#dialogs) :is(.pc139-desk,.pc140-ledger) nav button{height:auto;min-height:44px;white-space:normal}
+}
+
+/* The active city UI uses dialogue pages for the same native actions. */
+#app .r122-front:is([data-r122-site="office"][data-r123="confirm"]:has([data-id="details127"]),
+                    [data-r122-site="inn"][data-r123="receipt"]) :is(.r122-place,.r122-voice,.r122-options){
+ --s147-front:#1b3028f0;
+ background:var(--s147-front);border-color:#b99560;color:#f4e8c9;min-width:0;
+}
+#app .r122-front:is([data-r122-site="office"][data-r123="confirm"]:has([data-id="details127"]),
+                    [data-r122-site="inn"][data-r123="receipt"]) :is(.r122-place h2,.r122-voice strong){color:#efcf95}
+#app .r122-front[data-r122-site="office"][data-r123="confirm"]:has([data-id="details127"]) .r122-options [data-id="execute"]{
+ background:#e5c58b;color:#213a30;border-color:#fae1a9;font-weight:750;
+}
+#app .r122-front[data-r122-site="office"][data-r123="confirm"]:has([data-id="details127"]) .r122-options [data-id="execute"] :is(span,strong){color:inherit}
+#app .r122-front[data-r122-site="office"][data-r123="confirm"]:has([data-id="details127"]) .r122-options [data-id="details127"]{
+ background:#2d4539;color:#f4e8c9;border-color:#b99560;
+}
+
+/* A private audience still belongs to this interface family before any bond tier appears. */
+body:has(#app .r122-front[data-r122-site="people"]) #dialogs .dx8-stage :is(.m64-place,.dx8-speech [data-s64-panel]){
+ color:#f4e8c9;background-color:#1b3028f0;border-color:#b99560;
+}
+body:has(#app .r122-front[data-r122-site="people"]) #dialogs .dx8-stage .m64-place .r129-bond b{
+ background:#324c40;border-color:#b99560;color:#efcf95;
+}
+body:has(#app .r122-front[data-r122-site="people"]) #dialogs .dx8-stage .dx8-speech strong{color:#efcf95}
+
+@media (hover:none){
+ body:has(#dialogs .r127-stage[data-r127-scene="review"]) :is(.atlas83-hint,.cp64-note[role="tooltip"]){display:none!important}
+}
+@media(max-width:600px){
+ #app .r122-front .r122-options:has(.pc139-desk[open]) > [data-id="leave"]{
+  position:relative;inset:auto;
+ }
+ #app .room143-secondary:has(.pc139-desk[open]){scroll-padding-block:8px}
+}
+
+/* Touch does not have keyboard shortcuts. Keep the actual buttons. */
+@media (hover:none) and (max-width:760px){
+ #app :is([data-action="pc113-catalog"],[data-action="pc113-milestones"]) :is(kbd,.kbd),
+ #app .r114-shell-links kbd{display:none!important}
+}
+
+/* The old paper sheet has explicit brown foregrounds; re-colour its text as well as its surface. */
+#dialogs .ob88-dialog .ob88 :is(header small,.ob88-award span,.ob88-caption,footer small){
+ color:#e1d1ad;
+}
+#dialogs .ob88-dialog .ob88>p:not(.ob88-caption){color:#f4e8c9}
+#dialogs .ob88-dialog .ob88 header>b{background:#304a3d;color:#f1d18e;border-color:#bd9861}
+#dialogs .ob88-dialog .ob88 footer button.plain{
+ background:#293f35;color:#f4e8c9;border-color:#b99560;
+}
+
+#dialogs .dx8-stage.m64-encounter .dx8-speech{background:none}
