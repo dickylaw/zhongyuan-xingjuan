@@ -1,0 +1,109 @@
+/* The same dark lacquer, warm parchment and brass used by the market and route desks. */
+:root{--career-ink:#142722;--career-deep:#11201c;--career-board:#203630;--career-paper:#f3e7ca;--career-dim:#d0c5a9;--career-line:#947746;--career-glint:#e8c680;--career-focus:#ffdfa2}
+#dialogs :is([data-career-desk],.hero95-shell,.dialog:has(>.g43-panel)){
+ color:var(--career-paper);background:linear-gradient(125deg,#23392f,var(--career-deep) 76%);
+ border:1px solid var(--career-line);border-radius:5px;box-shadow:0 22px 70px #0009;box-sizing:border-box;
+ scrollbar-color:#a28b60 #192a25;
+}
+#dialogs :is([data-career-desk],.hero95-shell,.dialog:has(>.g43-panel)) :is(button,summary):focus-visible,
+#app .journal :is(button,select):focus-visible{outline:2px solid var(--career-focus);outline-offset:2px}
+#dialogs :is([data-career-desk],.dialog:has(>.g43-panel))>.dialog-title{
+ position:sticky;top:0;z-index:5;margin:0 0 13px;padding:10px 0;border-bottom:1px solid var(--career-line);
+ background:var(--career-ink);color:var(--career-paper);gap:10px;
+}
+#dialogs :is([data-career-desk],.dialog:has(>.g43-panel))>.dialog-title :is(h1,h2,.kicker){color:var(--career-paper)}
+#dialogs .dialog[data-career-desk=system]{width:min(660px,calc(100vw - 22px));max-height:min(94dvh,800px);padding:0 22px 18px;overflow:auto}
+[data-career-desk=system]>p{color:var(--career-dim);line-height:1.5;margin:.52rem 0 .72rem}
+[data-career-desk=system] .save-chip75{display:block;padding:6px 10px;border:1px solid #a78b56;background:#1e3626;color:#d9e4b0}
+.career145-system{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:.75rem 0}
+.career145-group{display:flex;flex-direction:column;gap:8px;border:1px solid #a78954;background:#203630;padding:9px;min-width:0}
+.career145-group h3{display:flex;align-items:center;gap:8px;margin:0;padding:0;color:#edd4a1;font-size:.93rem}
+.career145-group h3 i{font-style:normal;display:inline-grid;place-items:center;width:25px;height:25px;background:#a17d3d;color:#161e17}
+.career145-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;align-content:start}
+#dialogs .career145-actions>button,#dialogs .career145-end>button{color:#f5e9ca;background:#314942;border:1px solid #ab8e56;text-align:start;font-size:.86rem;padding:7px 8px;min-height:36px;white-space:normal}
+#dialogs .career145-actions>button:hover,#dialogs .career145-end>button:hover{background:#415d4c}
+#dialogs .career145-actions>[data-action=save-now75]{color:#25342c;background:#e4cc95;border-color:#eddcaa;font-weight:800}
+.career145-end{display:flex;margin-top:.6rem;padding-top:.7rem;border-top:1px solid var(--career-line)}
+#dialogs .hero95-sheet>header{position:sticky;top:0;z-index:4;background:#172b24;border-bottom:1px solid var(--career-line)}
+#dialogs .hero95-main{grid-template-columns:minmax(225px,.95fr) minmax(0,1.85fr)}
+#dialogs .hero95-sheet figure{min-height:395px}
+#dialogs .hero95-board{background:#192e28;gap:9px;padding:12px}
+#dialogs .hero95-board section{background:#233c34;border:1px solid #917845;color:var(--career-paper);min-width:0}
+#dialogs .hero95-board section h3{color:#f0d49c;border-bottom:1px solid #ad8b4e;padding-bottom:.34em;margin-bottom:0}
+#dialogs .hero95-board dl>div{border-top:1px solid #ffffff13}
+#dialogs .hero95-board dd{color:#fff2ce;font-variant-numeric:tabular-nums}
+#dialogs .hero95-sheet>footer{color:#e1d2af;background:#1d3128;border-top:1px solid var(--career-line)}
+#dialogs .dialog:has(>.g43-panel){width:min(1110px,calc(100vw - 22px));max-height:94dvh;overflow:auto;padding:0 16px 12px}
+#dialogs .g43-panel{display:block;padding:0;color:var(--career-paper);border:0;background:none;min-width:0}
+#dialogs .g43-panel>header{margin-bottom:8px;align-items:center;padding:6px 0;color:var(--career-paper);background:none}
+#dialogs .g43-panel>nav{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}
+#dialogs .g43-panel :is(nav,footer,.g43-actions)>button{padding:7px 9px;background:#304940;color:var(--career-paper);border:1px solid var(--career-line);min-height:34px}
+#dialogs .g43-panel :is(nav,footer)>button[aria-pressed=true]{background:#d9bd83;color:#17241b;font-weight:800}
+#dialogs .g43-panel :is(nav,footer,.g43-actions)>button:disabled{opacity:.56}
+#dialogs .g43-panel :is(.g43-intro,.g43-balance,.g43-empty,.g43-slots>div,.g43-card,.g43-stall,.g43-info,.g43-chip){color:var(--career-paper)}
+#dialogs .g43-panel :is(.g43-empty,.g43-slots>div,.g43-card,.g43-stall){border:1px solid #a48c58;background:#203730}
+#dialogs .g43-panel :is(.g43-info p,.g43-stall p,.g43-intro){color:#e0d7bb}
+#dialogs .g43-panel .g43-card :is(button,small){overflow-wrap:anywhere}
+#dialogs .g43-panel :is(.g43-grid,.g43-slots){gap:8px}
+#dialogs .g43-panel .g43-figure{background:#1b2e26;border-color:#af915f}
+#app .journal.folio{background:linear-gradient(128deg,#223c31,#112620);color:var(--career-paper);border:1px solid var(--career-line);border-radius:5px;box-shadow:0 16px 48px #0006}
+#app .journal.folio>:is(.section-title,header,div:first-child) :is(h1,h2,small){color:var(--career-paper)}
+#app .journal .j87-nav{background:#122b23;border:1px solid #a68a56;padding:7px;box-sizing:border-box}
+#app .journal .j87-leaves,#app .journal .j87-volumes{gap:5px}
+#app .journal .j87-spine,#app .journal .j87-leaf,#app .journal .j87-compact select{background:#243c35;color:var(--career-paper);border:1px solid #a48b57;border-radius:2px;min-height:33px}
+#app .journal :is(.j87-spine,.j87-leaf)[aria-pressed=true]{background:#d9bf84;color:#17241b}
+#app .journal .journal-body{scrollbar-color:#9f8553 #1b3029;padding-inline:3px}
+#app .journal .ledger-sheet{background:#efe4c5;border:1px solid #a88b5b;color:#293029;border-radius:2px}
+@media(max-width:600px){
+ #dialogs .dialog[data-career-desk=system]{padding:0 10px 11px}
+ .career145-system{gap:6px}
+ .career145-group{padding:6px}
+ .career145-actions{grid-template-columns:minmax(0,1fr)}
+ #dialogs .career145-actions>button{min-height:34px}
+ #dialogs .hero95-main{grid-template-columns:minmax(0,1fr)}
+ #dialogs .hero95-sheet figure{min-height:168px}
+ #dialogs .hero95-board{padding:7px;gap:6px}
+ #dialogs .hero95-sheet h2{font-size:1.66em}
+ #dialogs .hero95-board section{padding:.45em .52em}
+ #dialogs .dialog:has(>.g43-panel){padding:0 9px 10px}
+ #dialogs .g43-panel .g43-grid{grid-template-columns:minmax(0,1fr)}
+ #dialogs .g43-panel .g43-landscape{min-height:102px}
+ #dialogs .g43-panel>nav>button{flex:1 0 24%}
+ #app .journal .j87-volumes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ #app .journal .j87-spine{padding:3px;font-size:.75rem}
+}
+@media(max-width:600px){
+ /* Fit the three essential rows, never ellipsize the hero's name, date or numbers. */
+ #app .game.shell64:is([data-mode=world],[data-mode=town])>.shell64-player{
+  width:min(48vw,188px);max-width:none;min-width:0;max-height:none;min-height:0;
+  grid-template-columns:29px minmax(0,1fr);gap:5px;padding:5px 6px;
+ }
+ #app .game.shell64:is([data-mode=world],[data-mode=town])>.shell64-player picture{width:29px;inline-size:29px}
+ #app .game.shell64:is([data-mode=world],[data-mode=town])>.shell64-player .shell64-wheel{display:none}
+ #app .shell64-player .shell64-identity{display:grid;gap:3px;overflow:visible}
+ #app .shell64-player .shell64-identity>div{min-width:0;display:flex;gap:5px;flex-wrap:wrap;align-items:baseline}
+ #app .shell64-player .shell64-identity>div:first-child>strong{overflow:visible;white-space:normal;overflow-wrap:anywhere;line-height:1.13;font-size:14px}
+ #app .shell64-player .shell64-identity>div:first-child>small{display:none}
+ #app .shell64-player :is(#date,.shell64-here,.shell64-stats,.shell64-stamina){font-size:11px;white-space:nowrap;overflow:visible;text-overflow:clip}
+ #app .shell64-player .shell64-here{font-size:10px;white-space:normal}
+ #app .shell64-player .shell64-stamina>span:first-child,#app .shell64-player .shell64-stats{flex:none}
+ #app .shell64-player .shell64-meter{display:none}
+}
+#app .journal.folio>.head-copy :is(.kicker,h2),#app .journal .j87-compact>span{color:#f4e4bc}
+#dialogs .dialog[data-career-desk=system]>p.save-compat{color:#d6c6a5}
+#dialogs .dialog[data-career-desk=system] .career145-actions>button:is(.plain,.gold),#dialogs .dialog[data-career-desk=system] .career145-end>button.plain{background:#314942;color:#f5e9ca;border-color:#ab8e56}
+#dialogs .dialog[data-career-desk=system] .career145-actions>button[data-action=save-now75]{background:#e4cc95;color:#25342c;border-color:#eddcaa}
+#dialogs .dialog[data-career-desk=system] .career145-actions>button:hover,#dialogs .dialog[data-career-desk=system] .career145-end>button:hover{box-shadow:inset 0 0 0 1px #ffe1a563}
+#dialogs .g43-panel>header{flex-wrap:wrap;gap:5px 16px}
+#dialogs .g43-panel>header h2{font-size:clamp(1.35rem,3vw,2.3rem);margin:.15em 0;white-space:normal;color:#ffe8b4}
+#dialogs .g43-panel .g43-balance{flex-wrap:wrap;line-height:1.4}
+@media(max-width:600px){
+ #dialogs .hero95-sheet figure img{object-position:50% 14%}
+ #dialogs .g43-panel>header .g43-balance{width:100%;justify-content:flex-start}
+ #dialogs .g43-panel>header .g43-balance .g43-chip{padding:3px 5px}
+}
+@media(pointer:coarse){
+ body:has(#app .journal.folio,#dialogs .hero95-shell,#dialogs [data-career-desk],#dialogs .g43-panel) :is(.cp64-note,.p121-hover){display:none}
+}
+/* Only the outside title stands on dark lacquer; paper sections keep ink text. */
+#app .journal.folio > .head-copy :is(.kicker,h2){color:#f5e4bf!important;text-shadow:none}
