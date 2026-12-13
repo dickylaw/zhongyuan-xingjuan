@@ -1,0 +1,129 @@
+/* V146 — one lacquer and brass language for the two native battle surfaces.
+   No duplicated controls: each button retains its original event and state. */
+:is(.sk-shell,.hx-v10-dialog){
+ --b146-paper:#f6e9c9;--b146-gold:#e6c486;--b146-line:#ab8853;
+ --b146-glass:linear-gradient(150deg,#29453cee,#112922f7 76%);
+ --b146-hit:#e79a82;--b146-life:#b4ddb1;--b146-qi:#9fcedb;
+}
+.sk-shell :is(.sk-commands,.sk-options,.sk-docket,.sk-receipt),
+.hx-v10-dialog :is(.hx-orders,.hx-commands,.hx-strip,.hx-last,.hx-report29){
+ color:var(--b146-paper);
+}
+html body .sk-shell :is(.sk-commands,.sk-docket,.sk-receipt),
+html body .hx-v10-dialog :is(.hx-orders,.hx-strip,.hx-last,.hx-report29){
+ background:var(--b146-glass)!important;
+ border:1px solid var(--b146-line)!important;
+ box-shadow:inset 0 0 0 2px #142720,inset 0 0 0 3px #c8a36836,0 5px 15px #0b181674!important;
+ border-radius:5px!important;
+}
+html body :is(.sk-shell .sk-commands,.sk-shell .sk-options,.sk-shell .sk-footbar,.hx-v10-dialog .hx-orders,.hx-v10-dialog .hx-commands,.hx-v10-dialog .hx-report-actions24) button{
+ color:var(--b146-paper);
+ background:linear-gradient(158deg,#304e44,#1b332c);
+ border-color:#aa8d58;
+ text-shadow:none;
+}
+html body :is(.sk-shell,.hx-v10-dialog) button:is(:focus-visible):not(:disabled){
+ outline:2px solid #ffdd97;outline-offset:1px;
+}
+html body .sk-shell :is(.sk-commands,.sk-options,.sk-footbar) button:is([aria-pressed=true],.active,[data-sk-action=commit]),
+html body .hx-v10-dialog :is(.hx-orders,.hx-commands,.hx-report-actions24) button:is([aria-pressed=true],.active,[data-hx=engage],[data-hx=finish]){
+ color:#24372c;background:linear-gradient(152deg,#f1dbaa,#d4ac70);border-color:#efce8e;text-shadow:none;font-weight:800;
+}
+html body :is(.sk-shell .sk-hp,.hx-v10-dialog .hx-gauges,.hx-v10-dialog .hx-morale23) :is(b,strong){color:var(--b146-paper)}
+.sk-shell .sk-hp progress{accent-color:var(--b146-life)}
+.sk-shell .sk-hp progress::-webkit-progress-value{background:linear-gradient(90deg,#6ca687,var(--b146-life))}
+.sk-shell .sk-foe .sk-hp progress::-webkit-progress-value{background:linear-gradient(90deg,#a4584b,var(--b146-hit))}
+.sk-shell .sk-qi progress::-webkit-progress-value{background:linear-gradient(90deg,#568fa5,var(--b146-qi))}
+html body .hx-v10-dialog .hx-curtain.hx-result22>section{
+ background:var(--b146-glass)!important;color:var(--b146-paper)!important;
+ border:1px solid var(--b146-gold)!important;
+ box-shadow:inset 0 0 0 3px #1e362b,inset 0 0 0 4px #a78651,0 14px 38px #0c1615b0;
+}
+html body .hx-v10-dialog .hx-result22 :is(h2,h3,.hx-verdict-line),
+html body .sk-shell .sk-receipt :is(h2,h3,strong){color:var(--b146-gold)}
+html body .hx-v10-dialog .hx-result22 :is(.hx-dispatch-result24,.hx-loot24,.hx-report29){color:var(--b146-paper)}
+@media(max-width:600px), (pointer:coarse){
+ #dialogs .hero95-sheet>footer{display:none}
+}
+@media(max-width:600px){
+ #dialogs .hero95-sheet figure img{position:absolute;inset:5px 0 0;width:100%;height:calc(100% - 5px);display:block;object-fit:cover;object-position:50% 14%;z-index:1}
+ #dialogs .hero95-sheet figure figcaption{z-index:2}
+ #dialogs .hero95-sheet figure{background:#172c24}
+}
+/* Portrait view: keep the board and the active order rail visible.
+   The native unit inspector becomes a drawer instead of a one-character column. */
+.battle146-dossier{display:none}
+@media(max-width:600px){
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header{
+  top:7px!important;left:7px!important;right:7px!important;height:46px!important;padding:4px 8px!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-strip{
+  top:59px!important;left:7px!important;width:calc(100% - 14px)!important;height:46px!important;padding:4px 8px!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-strip div>strong{font-size:12px!important;line-height:1.25}
+ html body dialog.hx-v10-dialog[data-war-map] .r2nav{
+  top:112px;left:7px;right:7px;transform:none;justify-content:center;gap:3px;padding:4px 3px;min-height:34px;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .r2nav b{display:none}
+ html body dialog.hx-v10-dialog[data-war-map] .r2nav button{padding:4px 6px;min-width:27px;min-height:30px;font-size:12px}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-orders{
+  display:grid!important;grid-template-columns:minmax(52px,1fr) minmax(64px,1fr) minmax(52px,.78fr) minmax(102px,1.7fr);
+  gap:5px;align-items:stretch;left:7px!important;width:calc(100% - 14px)!important;
+  bottom:max(7px,env(safe-area-inset-bottom))!important;height:55px!important;padding:5px!important
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-orders button{font-size:12px;line-height:1.2;padding:4px 3px;min-width:0;white-space:normal}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-orders .hx-round{align-self:center}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-orders .hx-round :is(small,b){font-size:11px;white-space:nowrap;line-height:1.25}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-col>.hx-key{
+  bottom:68px!important;left:7px!important;width:calc(100% - 120px)!important;height:33px!important;
+  min-height:33px!important;padding:0 5px!important;overflow:hidden
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .battle146-dossier{
+  display:block;position:absolute;z-index:8;right:7px;bottom:68px;width:100px;height:33px;
+  color:#f7e9c7;background:#273e35;border:1px solid #c9a875;border-radius:4px;font-size:12px
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .battle146-dossier[aria-expanded=true]{background:#edce91;color:#27392f}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell main>aside{
+  display:none!important;top:auto!important;bottom:107px!important;left:7px!important;right:7px!important;
+  width:auto!important;height:auto!important;max-height:min(46dvh,340px)!important;padding:10px!important;z-index:8!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map][data-battle146-dossier=open] .hx-board-shell main>aside{display:flex!important}
+ html body dialog.hx-v10-dialog[data-war-map] .zyBadge{display:none!important}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell .hx91-rail{
+  left:7px!important;top:155px!important;width:min(285px,calc(100% - 14px))!important;max-height:45dvh!important;
+ }
+}
+@media(max-width:600px){
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header .hx-map-title{
+  display:block!important;position:static!important;flex:1;min-width:0;
+  text-align:left!important;transform:none!important;pointer-events:none;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] header .hx-map-title h2{
+  margin:0!important;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-size:14px!important;color:#fae5b5!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] header .hx-map-title span{display:none!important}
+}
+@media(pointer:coarse){
+ .sk-shell .sk-help kbd,.sk-shell .sk-aim-tool kbd,.sk-shell [data-sk-action=exit] kbd{display:none}
+}
+/* On phones, wind, title and native exit share one real row. */
+@media(max-width:600px){
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header{
+  display:grid!important;grid-template: minmax(0,1fr) / minmax(0,1fr) auto auto!important;
+  align-items:center!important;column-gap:6px!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header>.hx-brand{display:none!important}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header>.hx-map-title{
+  grid-area:1/1!important;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header>.hx91-weather{
+  position:static!important;grid-area:1/2!important;display:flex!important;
+  gap:3px!important;min-width:0;align-items:center!important;justify-content:center!important;
+  padding:3px 5px!important;margin:0!important;white-space:nowrap;font-size:12px!important;color:#f5dfb2;
+ }
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header>.hx91-weather small{display:none}
+ html body dialog.hx-v10-dialog[data-war-map] .hx-board-shell>header>button[data-hx]{
+  position:static!important;grid-area:1/3!important;margin:0!important;white-space:nowrap;
+ }
+}
