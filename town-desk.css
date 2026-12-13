@@ -37,3 +37,28 @@
 @media(max-width:759px){
  #app .t64-town[data-town-desk] .t64-board{left:7px;right:7px;width:auto;max-width:none}
 }
+
+/* Small screens give the minimap, journey actions and notices separate rows. */
+@media (max-width:600px) {
+ #app .game.shell64[data-mode=world] .world40>.map40-mini{
+  bottom:max(8px,env(safe-area-inset-bottom));
+ }
+ #app .game.shell64[data-mode=world] .world40>.map93-controls{
+  bottom:calc(163px + env(safe-area-inset-bottom));left:50%;
+  max-width:calc(100% - 24px);translate:-50% 0;
+ }
+
+}
+
+@media (max-width:600px) {
+ #app .game.shell64:is([data-pc109=world],[data-pc109=town]) .shell64-player{max-width:calc(36vw - 6px)}
+ body #app:has(.game.shell64:is([data-mode=world],[data-mode=town]))~#toasts.show:not(.town-receipt31){
+  inset:var(--toast143-top,25vh) auto auto 50%;width:max-content;height:max-content;
+  max-width:calc(100vw - 28px);padding:.4em .75em;font-size:12px;
+  line-height:1.4;box-sizing:border-box;pointer-events:none;
+ }
+ #toasts[data-toast143-docked="false"]{clip-path:inset(50%)}
+}
+@media (pointer:coarse) {
+ #app .game.shell64:is([data-mode=world],[data-mode=town]) kbd{display:none}
+}

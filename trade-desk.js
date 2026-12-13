@@ -26,7 +26,7 @@
   }
   function offer(which,order){
     const label=phaseLabels[which], n=quoteNumber(order);
-    if(!order) return `<div data-trade-offer="${which}" class="trade143-offer" ${side!==which?'hidden':''}><p>這批貨暫時${which==='buy'?'買唔到':'唔收購'}。</p></div>`;
+    if(!order) return `<div data-trade-offer="${which}" class="trade143-offer" ${side!==which?'hidden':''}><p>這批貨暫時${which==='buy'?'買不到':'不收購'}。</p></div>`;
     const blocked=order.enabled===false;
     return `<div data-trade-offer="${which}" class="trade143-offer" ${side!==which?'hidden':''}>
       <div class="trade143-grand"><span>${which==='buy'?'應付':'可收'}</span><strong>${n?n.total+' <small>錢</small>':escape(order.description||'請核對牌價')}</strong>${n?`<small>每件 ${n.unit} 錢</small>`:''}</div>

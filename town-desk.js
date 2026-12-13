@@ -37,3 +37,47 @@
  }).observe(app,{childList:true,subtree:true});
  app.querySelectorAll(selector).forEach(mount);
 })();
+
+/* Keep ephemeral status text out of the way of touch controls. */
+(() => {
+ 'use strict';
+ const app=document.querySelector('#app'),toast=document.querySelector('#toasts');
+ if(!app||!toast)return;
+ const narrow=matchMedia('(max-width:600px)'),touch=matchMedia('(pointer:coarse)');
+ const obstacles='.t64-board,.shell64-player,.shell64-toolbar,.shell64-tools,.shell64-goal-body:not([hidden]),.map40-mini,.map93-controls,.map-info:not(:empty),.r2token:not([hidden]),.r2dock,.shell64-world-pocket';
+ let frame=0;
+ function queue(){if(!frame&&narrow.matches&&toast.classList.contains('show'))frame=requestAnimationFrame(place)}
+ function place(){
+  frame=0;const game=app.querySelector('.game.shell64:is([data-mode=world],[data-mode=town])');
+  if(!game||!narrow.matches||!toast.classList.contains('show')||toast.classList.contains('town-receipt31')){
+   toast.removeAttribute('data-toast143-docked');return;
+  }
+  const r=toast.getBoundingClientRect(), view=window.visualViewport;
+  if(!r.width||!r.height)return;
+  const edge=8, height=view?.height||innerHeight;
+  const blocks=[...game.querySelectorAll(obstacles)].map(el=>el.getBoundingClientRect())
+    .filter(b=>b.width&&b.height&&b.left<r.right+edge&&b.right>r.left-edge);
+  const spots=[...new Set([Math.round(height*.28),...blocks.flatMap(b=>[Math.ceil(b.bottom+edge),Math.floor(b.top-r.height-edge)]),edge])]
+    .filter(y=>y>=edge&&y+r.height<=height-edge)
+    .sort((x,y)=>Math.abs(x-height*.28)-Math.abs(y-height*.28));
+  const y=spots.find(y=>blocks.every(b=>y+r.height<=b.top-edge||y>=b.bottom+edge));
+  if(Number.isFinite(y))toast.style.setProperty('--toast143-top',y+'px');
+  toast.dataset.toast143Docked=String(Number.isFinite(y));
+ }
+ const watched=()=>{if(!narrow.matches)toast.removeAttribute('data-toast143-docked');else queue()};
+ new MutationObserver(watched).observe(toast,{attributes:true,attributeFilter:['class','hidden'],childList:true,characterData:true,subtree:true});
+ new MutationObserver(records=>{if(records.some(r=>r.type==='childList'||r.target.matches('.r2token,.r2dock,.r2intel,.map93-controls,.shell64-goal-body,.game')))queue()})
+   .observe(app,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','style','data-mode']});
+ narrow.addEventListener('change',watched);window.addEventListener('resize',watched);window.visualViewport?.addEventListener('resize',watched);
+ // Old exit captions may use plain text instead of a <kbd>; preserve labels and commands.
+ const gameMode='.game.shell64:is([data-mode=world],[data-mode=town])';
+ function strip(root){if(!touch.matches)return;
+  const buttons=root.matches('button,a')?[root]:root.querySelectorAll('button,a');
+  for(const el of buttons)if(el.closest(gameMode))for(const n of el.childNodes)
+   if(n.nodeType===Node.TEXT_NODE&&/\s*\[[MIG]\]/.test(n.data))n.data=n.data.replace(/\s*\[[MIG]\]/g,'');
+ }
+ new MutationObserver(records=>{if(touch.matches)for(const r of records)for(const node of r.addedNodes)if(node instanceof Element)strip(node)})
+   .observe(app,{childList:true,subtree:true});
+ touch.addEventListener('change',()=>strip(app));
+ strip(app);queue();
+})();
