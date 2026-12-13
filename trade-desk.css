@@ -1,0 +1,108 @@
+/* 《渡火》：貨架和交割單。只改畫面，成交由原本買賣引擎辦理。 */
+#app .r122-front:has(.trade143) .r122-dialogue {
+ position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;padding:clamp(8px,3vw,48px);
+ background:linear-gradient(120deg,#070f12a0,#060e12cd);z-index:3;
+}
+#app .r122-front:has(.trade143) .r122-dialogue > .r122-voice {display:none}
+#app .trade143 {
+ --ink:#10272c;--frame:#92754b;--sub:#becdc5;--gold:#f5d99e;
+ width:min(1100px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;box-sizing:border-box;
+ background:radial-gradient(ellipse at 80% 0,#22454a,#10272c 58%,#0c1c20);
+ border:1px solid var(--frame);outline:1px solid #bea57545;outline-offset:-5px;color:#f9edcf;
+ border-radius:4px;box-shadow:0 21px 90px #000b;padding:clamp(12px,2vw,29px);
+}
+#app .trade143 * {box-sizing:border-box}
+#app .trade143 h2,#app .trade143 h3,#app .trade143 p {margin:0}
+#app .trade143 button {
+ min-width:0;min-height:42px;font:inherit;color:inherit;cursor:pointer;
+ background:#1b3436;border:1px solid #8a775b;border-radius:2px;
+}
+#app .trade143 button:is(:hover,:focus-visible):not(:disabled),#app .trade143 button[aria-pressed=true]{
+ background:#315a58;border-color:#ebc785;color:#fff1ce
+}
+#app .trade143 button:focus-visible{outline:2px solid #fff1ce;outline-offset:1px}
+#app .trade143 button:disabled{opacity:.6;cursor:not-allowed}
+#app .trade143-head {
+ display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:clamp(8px,2vw,24px);
+ border-bottom:1px solid var(--frame);padding-bottom:13px;margin-bottom:15px;
+}
+#app .trade143-head h2 {font-size:clamp(1.2rem,3vw,2.25rem);color:var(--gold);letter-spacing:.1em}
+#app .trade143-head small,#app .trade143-wallet span {color:var(--sub);font-family:system-ui,sans-serif;font-size:.8rem}
+#app .trade143-wallet{text-align:right;white-space:nowrap}
+#app .trade143-wallet>* {display:block}
+#app .trade143-wallet strong {font-size:1.25rem;font-variant-numeric:tabular-nums;color:var(--gold)}
+#app .trade143-return{padding:0 12px}
+#app .trade143-body {display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(12px,3vw,38px);align-items:start}
+#app .trade143-items {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#app .trade143-shelves section+section {margin-top:14px}
+#app .trade143-shelves h3 {color:var(--sub);font-size:.85rem;letter-spacing:.16em;margin-bottom:7px}
+#app .trade143 .trade143-item {display:flex;justify-content:flex-start;align-items:center;gap:10px;text-align:start;padding:6px 10px}
+#app .trade143-item b,#app .trade143-item small {display:block}
+#app .trade143-item small{color:var(--sub);font-size:.75rem}
+#app .trade143-thumb{display:grid;place-items:center;width:42px;height:42px;background:#0b1f24;flex:none;border:1px solid #8a775b77;font-style:normal;color:var(--gold)}
+#app .trade143-thumb img{width:100%;height:100%;object-fit:contain}
+#app .trade143-ticket{background:#071a20b9;border:1px solid #806e50;padding:clamp(9px,1.6vw,20px)}
+#app .trade143-side,#app .trade143-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#app .trade143-line{display:flex;gap:8px;justify-content:space-between;align-items:baseline;margin:14px 0}
+#app .trade143-line h3 {font-size:1.25rem;color:var(--gold)}
+#app .trade143-line span {font-size:.8rem;color:var(--sub);white-space:nowrap;margin-left:8px}
+#app .trade143-quant {display:flex;justify-content:space-between;align-items:center;gap:8px}
+#app .trade143-quant > div{display:flex;flex-wrap:wrap;gap:6px}
+#app .trade143-quant button{padding-inline:10px}
+#app .trade143-grand{margin:12px 0;border-block:1px solid #92754b80;padding:9px 0;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+#app .trade143-grand strong{color:var(--gold);font-size:1.75rem;font-variant-numeric:tabular-nums}
+#app .trade143-grand small{color:var(--sub);font-size:.8rem}
+#app .trade143 .trade143-primary{width:100%;background:#e9c889;color:#172524;border-color:#fae0a7;font-weight:750}
+#app .trade143 .trade143-primary:hover:not(:disabled){background:#f2d9a3;color:#101c1b}
+#app .trade143 .trade143-blocked,#app .trade143 .trade143-heard{color:#ffe3a2;font-size:.82rem;margin-block:6px}
+#app .trade143-finish{max-width:500px;display:grid;gap:10px;padding:24px 12px;margin:auto;text-align:center}
+#app .trade143-finish > i{margin:auto;display:grid;place-items:center;width:44px;aspect-ratio:1;background:#793e32;color:#ffdfaa;border:1px solid #e6bd76;font-size:1.25rem;font-style:normal}
+#app .trade143-finish small{color:var(--sub);letter-spacing:.12em}
+#app .trade143-finish h3,#app .trade143-confirmTotal{font-size:1.35rem;color:var(--gold)}
+#app .trade143 [hidden]{display:none!important}
+@media(max-width:760px){
+ #app .r122-front:has(.trade143) .r122-dialogue{padding:6px;align-items:start}
+ #app .trade143-body{grid-template-columns:1fr;gap:8px}
+ #app .trade143-head{margin-bottom:8px;padding-bottom:7px}
+ #app .trade143-head h2{letter-spacing:.02em}
+ #app .trade143-head small,#app .trade143-wallet span{font-size:.69rem}
+ #app .trade143-items{gap:4px}
+ #app .trade143-shelves section+section{margin-top:6px}
+ #app .trade143-shelves h3{margin-bottom:4px;font-size:.71rem}
+ #app .trade143 .trade143-item{font-size:.83rem;gap:6px;padding:3px 5px}
+ #app .trade143-thumb{width:28px;height:28px}
+ #app .trade143-item small{font-size:.65rem}
+ #app .trade143-line{margin:8px 0}
+ #app .trade143-line h3{font-size:1.02rem}
+ #app .trade143-grand{padding:4px 0;margin:6px 0;font-size:.85rem}
+ #app .trade143-grand strong{font-size:1.34rem}
+}
+/* Shared reception layout. A player sees common actions first everywhere. */
+#app .r122-front[data-room-desk] .r122-options{
+ padding:9px;grid-template-columns:minmax(0,1fr);background:linear-gradient(108deg,#0a1b20f0,#132d2ef0);
+}
+#app .r122-front[data-room-desk] .r122-options > *:not(.r124-pager){grid-column:1/-1}
+#app .room143-label{
+ color:#dcc48e;font-size:.78rem;letter-spacing:.17em;border-bottom:1px solid #a4825266;padding:3px 4px 7px
+}
+#app .r122-front[data-room-desk] .r122-options > button:not([data-id=leave]) {
+ min-height:47px;padding:7px 12px;
+}
+#app .room143-action,#app .room143-intent {display:block}
+#app .room143-action .r122-pending{display:inline-block;margin-left:8px}
+#app .room143-intent{font-size:.73rem;line-height:1.35;color:#d0dcd2;font-weight:400}
+#app .r122-front[data-room-desk] .room143-more > summary{
+ display:flex!important;align-items:center;justify-content:space-between;gap:12px;padding:6px 9px;min-height:43px;
+ list-style:none;cursor:pointer;border:1px solid #9c825a;color:#e7d4a7;background:#183032;
+}
+#app .room143-more > summary::-webkit-details-marker{display:none}
+#app .r122-front[data-room-desk] .room143-more > summary::after{content:none!important}
+#app .room143-more > summary small{color:#cdd7cc;font-size:.69rem;margin-left:auto}
+#app .room143-more > summary:focus-visible{outline:2px solid #ffe5ae}
+#app .room143-secondary{display:grid;gap:5px;padding-block:6px;max-height:min(37dvh,350px);overflow:auto;overscroll-behavior:contain}
+#app .room143-secondary details{margin-block:0}
+@media(max-width:759px){
+ #app .r122-front[data-room-desk] .r122-options{padding:5px}
+ #app .r122-front[data-room-desk] .r122-options > button:not([data-id=leave]){min-height:42px;padding:4px 8px}
+ #app .room143-intent{font-size:.68rem}
+}
