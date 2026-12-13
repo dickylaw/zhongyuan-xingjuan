@@ -28,7 +28,7 @@
    if(button.dataset.id.endsWith(':road')){roadEnergy=Number(m[3]);roadDays=m[1]}
    const row=node('span','','route144-figures');
    row.append(node('span',m[1]),node('span',m[2]),node('span','體力 '+m[3]));
-   const copy=m[5].trim();detail.replaceChildren(row);
+   const copy=m[5].trim().replace('無須應付道路事件。','如遇沿途小事，可照原程趕路，不另耗錢、體力或時間。');detail.replaceChildren(row);
    if(copy)detail.append(node('span',copy,'route144-risk'));
   }
   const status=route.querySelector('.r2notice');
@@ -45,6 +45,10 @@
   }
   const trip=route.querySelector('[aria-label="官道行旅"]');
   if(trip){
+   const intro=trip.querySelector('.journey85-route-note');
+   if(intro)intro.textContent=intro.textContent
+    .replace('普通驛道不接奇遇，亦免散車貨損。','普通驛道可略過沿途小事，亦免散車貨損。')
+    .replace('普通驛路不接奇遇。','普通驛道可略過沿途小事。');
    for(const choice of trip.querySelectorAll('button[data-action="journey85-book"]')){
     const detail=choice.querySelector('small');
     if(!detail||!Number.isFinite(roadEnergy))continue;
@@ -60,18 +64,37 @@
   if(tag&&/^[春夏秋冬]令[・·]\s*官道\s*\d+\s*日$/.test(tag.textContent.trim()))body.append(tag);
   const draft=node('section','','route144-confirm');draft.hidden=true;draft.setAttribute('aria-label','出發核對');
   const title=node('strong','出發核對'),quote=node('p',''),yes=node('button','確認出發'),no=node('button','返回路線');
-  yes.type=no.type='button';draft.append(title,quote,yes,no);route.append(draft);
+  yes.type=no.type='button';
+  quote.style.color='#f5e6bd';
+  yes.style.cssText='background:#d6b779;color:#182421;border:1px solid #eac78a;';
+  no.style.cssText='background:#263f3b;color:#f5e6bd;border:1px solid #80764e;';
+  draft.append(title,quote,yes,no);route.append(draft);
   let pending,dispatching=false;
   function reset(){const prev=pending;pending=null;draft.hidden=true;if(prev?.isConnected)prev.focus({preventScroll:true});}
   no.addEventListener('click',reset);
+  draft.addEventListener('contextmenu',ev=>{
+   if(draft.hidden||!pending)return;
+   ev.preventDefault();ev.stopPropagation();reset();
+  });
   draft.addEventListener('keydown',ev=>{if(ev.key==='Escape'){ev.preventDefault();ev.stopPropagation();reset()}});
   yes.addEventListener('click',()=>{const go=pending;reset();if(!go?.isConnected||go.disabled)return;dispatching=true;try{go.click()}finally{dispatching=false}});
   card.addEventListener('click',ev=>{
    const choice=ev.target.closest(modes);if(!choice||dispatching||!route.contains(choice)||choice.disabled||choice.getAttribute('aria-disabled')==='true')return;
    ev.preventDefault();ev.stopImmediatePropagation();pending=choice;
    const dest=card.querySelector('.route49-heading h3')?.textContent.trim()||'目的地';
-   quote.textContent=dest+'　／　'+choice.innerText.replace(/\s+/g,' ').trim();
-   draft.hidden=false;yes.focus({preventScroll:true});draft.scrollIntoView({block:'nearest'});
+   let label=choice.innerText.replace(/\s+/g,' ').trim();
+   const risk=choice.querySelector('.route144-risk')?.textContent.trim();
+   if(risk&&label.endsWith(risk))label=label.slice(0,-risk.length).trimEnd()+' · '+risk;
+   quote.textContent=dest+'　／　'+label;
+   const narrow=window.matchMedia('(max-width: 600px)').matches;
+   if(narrow){
+    draft.style.gridColumn='1 / -1';
+    choice.after(draft);
+   }else route.append(draft);
+   draft.hidden=false;
+   yes.focus({preventScroll:true});
+   if(narrow)choice.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+   else draft.scrollIntoView({block:'nearest'});
   },true);
   const secondary=[...body.children];
   if(secondary.length){

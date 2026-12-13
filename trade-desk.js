@@ -16,9 +16,11 @@
     const [kind,id]=item.id.split(':'), m=infoFor(view,item);
     const image=Object.hasOwn(stockIcon,id)?`<img src="./art/goods-v09/${id}.webp" alt="" draggable="false">`:`<span aria-hidden="true">特</span>`;
     const one=item.amounts[0];
-    const price=quoteNumber(one?.buy)?.unit??m.buy??m.price;
-    const small=Number.isFinite(price)?`買價 ${price} 錢`:kind==='wares'?'本地特產':'查牌價';
-    return action(item.id,`<i class="trade143-thumb">${image}</i><span><b>${escape(item.label)}</b><small>${escape(small)}</small></span>`,`aria-pressed="${active}" class="trade143-item"`);
+    const buy=quoteNumber(one?.buy)?.unit??m.buy??m.price;
+    const sell=quoteNumber(one?.sell)?.unit;
+    const buyLabel=Number.isFinite(buy)?`買價 ${buy} 錢`:kind==='wares'?'本地特產':'核對買價';
+    const sellLabel=Number.isFinite(sell)?`賣價 ${sell} 錢`:one?.sell?'核對賣價':'不收購';
+    return action(item.id,`<i class="trade143-thumb">${image}</i><span><b>${escape(item.label)}</b><small data-shelf-buy="${escape(buyLabel)}" data-shelf-sell="${escape(sellLabel)}">${escape(side==='sell'?sellLabel:buyLabel)}</small></span>`,`aria-pressed="${active}" class="trade143-item"`);
   }
   function quoteNumber(order){
     const match=/每件\s*([0-9]+)\s*錢[；;，,]\s*共\s*([0-9]+)\s*錢/.exec(order?.description??'');
@@ -64,5 +66,6 @@
     side=button.dataset.tradeSide;
     for(const b of panel.querySelectorAll('[data-trade-side]'))b.setAttribute('aria-pressed',String(b===button));
     for(const offer of panel.querySelectorAll('[data-trade-offer]'))offer.hidden=offer.dataset.tradeOffer!==side;
+    for(const tag of panel.querySelectorAll('[data-shelf-buy]'))tag.textContent=side==='sell'?tag.dataset.shelfSell:tag.dataset.shelfBuy;
   });
 })();
