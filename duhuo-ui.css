@@ -1,0 +1,110 @@
+/* 渡火 1.0: ink-teal panels, brass accents and action / intent hierarchy. */
+#app :is(.start-actions,.r122-options) {
+  --duhuo-rule:#a48353;
+  --duhuo-ink:linear-gradient(112deg,#203d41f7,#0c2027f8);
+  --duhuo-ink-active:linear-gradient(105deg,#386460,#18363b);
+  --duhuo-gold:#ffe0a5;
+}
+#app .hero-type .start-actions > button:is([data-action=new],[data-action=continue]),
+#app .r122-front .r122-options > button {
+  min-width:0;
+  border:1px solid var(--duhuo-rule);
+  border-inline-start:3px solid #b3894e;
+  border-radius:2px;
+  background:var(--duhuo-ink);
+  color:var(--duhuo-gold);
+  box-shadow:0 3px 8px #06101766;
+  line-height:1.35;
+  text-align:start;
+}
+#app .hero-type .start-actions > button:is([data-action=new],[data-action=continue]) {
+  display:block;
+  min-height:58px;
+  padding:7px 13px;
+}
+#app .r122-front .r122-options {
+  background:#07191ed6;
+  border-color:#92764c;
+  gap:6px;
+}
+#app .r122-front .r122-voice {
+  background:linear-gradient(0deg,#09191cf5,#142c2df0);
+  border-color:#a28354;
+}
+#app .r122-front .r122-options > button {
+  min-height:44px;
+  gap:10px;
+  padding:6px 10px;
+}
+#app .r122-front .r122-options > button > span {
+  min-width:0;
+  overflow-wrap:anywhere;
+  font-weight:650;
+}
+#app .r122-front .r122-options > button > i { flex:none; }
+#app .r122-front .r122-options > button:is(:first-of-type,:hover,:focus-visible):not(:disabled,[aria-disabled=true]),
+#app .hero-type .start-actions > button:is([data-action=new],[data-action=continue]):is(:hover,:focus-visible),
+#app .hero-type .start-actions > button[data-action=new] {
+  background:var(--duhuo-ink-active);
+  border-color:#eac582;
+}
+#app .r122-front .r122-options > button:is([data-id=leave],[data-id=back]) {
+  background:#142428;
+  color:#dfd8c5;
+  border-inline-start-color:#746c57;
+}
+#app .r122-front .r122-options > button:is(:disabled,[aria-disabled=true]) {
+  opacity:.64;
+  box-shadow:none;
+  border-inline-start-color:#847c70;
+}
+#app :is(.start-actions,.r122-options) > button:focus-visible {
+  outline:2px solid #ffe4ac;
+  outline-offset:1px;
+}
+#app .duhuo-intent {
+  display:block;
+  font:400 .73rem/1.25 system-ui,sans-serif;
+  color:#d1dcd5;
+  letter-spacing:0;
+  margin-top:2px;
+  white-space:normal;
+}
+@media (max-width:759px) {
+  #app .r122-front .r122-options {gap:4px;padding:5px}
+  #app .r122-front .r122-options > button {min-height:42px;padding:4px 7px;font-size:.8rem}
+  #app .duhuo-intent {font-size:.65rem}
+  #app .hero-type .start-actions > button:is([data-action=new],[data-action=continue]) {min-height:48px}
+}
+/* Keep optional ledgers compact, without taking away their native disclosure controls. */
+#app .r122-front .r122-options > details:not([open]) {
+  margin-block:0;
+}
+#app .r122-front .r122-options > details:not([open]) > summary {
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  column-gap:8px;
+  row-gap:0;
+  min-height:42px;
+  padding:4px 9px;
+  margin:0;
+  list-style:none;
+  border-color:#8b785c;
+  background:#142725;
+  text-align:start;
+}
+#app .r122-front .r122-options > details:not([open]) > summary::-webkit-details-marker {display:none}
+#app .r122-front .r122-options > details:not([open]) > summary::after {
+  content:'＋';
+  color:#dbc399;
+  grid-area:1/2/3/3;
+  font-size:.88em;
+}
+#app .r122-front .r122-options > details:not([open]) > summary > small {font-size:.72rem;line-height:1.2}
+#app .r122-front .r122-options > details:not([open]) > summary > strong {font-size:.91rem;line-height:1.3}
+#app .r122-front .r122-options > details > summary:focus-visible {outline:2px solid #ffe4ac;outline-offset:1px}
+@media (max-width:759px) {
+  #app .r122-front .r122-options > [data-id=leave]:last-child {grid-column:1/-1}
+  #app .r122-front .r122-options > details:not([open]) > summary > strong {font-size:.78rem}
+}
