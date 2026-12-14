@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V165　初平鐵三角</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=165&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
+<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V166　陳留起風</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=166&rev=2"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
 .shell64-player .zy-date-row155 #date{white-space:nowrap;min-width:0}
 @media(max-width:520px){
 #app .shell64-player .shell64-identity>.zy-date-row155{display:grid;grid-template-columns:minmax(0,1fr);gap:.12rem;align-items:start;line-height:1.22}
@@ -47,5 +47,74 @@
  #app .binder42 .binder42-tools>div{flex:1 0 100%;flex-wrap:wrap}
  #app .binder42 .binder42-tools nav{flex-wrap:wrap;min-width:0;max-width:100%}
 }
+</style><style id="zy166-style">/* V166 1080p: ink, garnet lacquer, brushed bronze, and paper. */
+:root{--z166-gold:#e0bd77;--z166-muted:#c2aa80;--z166-dark:#111915;--z166-serif:"Noto Serif TC","Songti TC","Microsoft JhengHei",serif}
+#app .game[data-zy166-art] .shell64-player{letter-spacing:.035em;border:1px solid #b08d57;color:#fff4d6;background:linear-gradient(106deg,#202c22f5,#111b16ed);box-shadow:0 7px 24px #0008,inset 0 0 0 3px #e9cc8a1c}
+#app .game[data-zy166-art] .shell64-player :is(strong,b,#date,small,.shell64-here){color:#f7e9c8}
+#app .game[data-zy166-art] .shell64-player .shell64-here{color:#d9bc80}
+#app .game[data-zy166-art] .shell64-icon{background:linear-gradient(#253126,#111914);border-color:#a98e5e;color:#ffe9b4;box-shadow:inset 0 0 0 2px #c7a66117}
+#app .zy166-identity{color:#f2ce80;font-size:.74em}
+#app .zy166-dock{position:absolute;left:clamp(14px,2.2vw,42px);top:clamp(130px,14vh,168px);max-width:min(370px,29vw);z-index:10;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 11px;align-items:center;padding:14px 17px;box-sizing:border-box;color:#f4e7cb;border:1px solid #a68149;border-left:4px solid #a74e39;background:linear-gradient(115deg,#2a2d22fa,#161e19f3 85%);box-shadow:0 11px 24px #140e09aa,inset 0 0 0 3px #cfab6514;font-family:var(--z166-serif)}
+#app [data-mode=room] .zy166-dock[data-ready=false]{display:none}
+#app .zy166-dockcopy{display:grid;min-width:0;gap:4px}
+#app .zy166-dockcopy small{font-size:.69rem;letter-spacing:.2em;color:#ddbe83}
+#app .zy166-dockcopy strong{font-size:clamp(1rem,1.22vw,1.4rem);letter-spacing:.09em}
+#app .zy166-dockcopy span{font-size:.82rem;line-height:1.4;color:#f2dbad;text-wrap:pretty}
+#app .zy166-dock[data-ready=true] .zy166-book{grid-column:2;text-align:right}
+#app .zy166-dock button,.zy166-cinema button,.zy166-archive button,.zy166-history button{font-family:inherit;cursor:pointer;border-radius:2px;letter-spacing:.04em;min-height:34px;padding:.42em .7em;transition:background .18s,box-shadow .18s;color:#fff0cb}
+#app .zy166-dock button:focus-visible,.zy166-cinema button:focus-visible,.zy166-archive button:focus-visible{outline:2px solid #fff1c3;outline-offset:3px}
+#app .zy166-dock .zy166-open,.zy166-primary,.zy166-cinema button.zy166-primary,.zy166-archive button.zy166-primary{background:linear-gradient(135deg,#743426,#49251e);border:1px solid #c89b55;color:#ffe5b1;box-shadow:inset 0 0 0 3px #e1b26117;min-height:40px}
+#app .zy166-dock .zy166-open:hover,.zy166-primary:hover{background:#8d4632;color:#fff4d3}
+#app .zy166-dock .zy166-book,.zy166-secondary,.zy166-close{background:#1c2821;border:1px solid #907447;color:#e6c994}
+.zy166-cinema,.zy166-archive{box-sizing:border-box;border:1px solid #d0ab64;color:#f6ead2;font-family:var(--z166-serif);background:#18211b;margin:auto;padding:0}
+.zy166-cinema::backdrop,.zy166-archive::backdrop{background:#0c100ddb;backdrop-filter:blur(3px)}
+.zy166-cinema{width:min(1540px,92vw);height:min(900px,90dvh);max-width:none;max-height:none;overflow:hidden;isolation:isolate;background:linear-gradient(0deg,#171e19 3%,#151a17c2 21%,transparent 62%),linear-gradient(100deg,#191714b0,transparent 65%),var(--zy166-back) center/cover;box-shadow:0 22px 120px #000}
+.zy166-cinema::before{content:"";position:absolute;inset:8px;z-index:8;border:1px solid #e3c07858;pointer-events:none}
+.zy166-filmhead{position:absolute;top:4.6%;left:5%;right:5%;display:flex;justify-content:space-between;align-items:start;z-index:3}
+.zy166-filmcap{display:grid;gap:.42em;text-shadow:0 3px 10px #000}
+.zy166-filmcap small{font-size:.74rem;letter-spacing:.27em;color:#f1ce8e}
+.zy166-filmcap b{font-size:clamp(1.4rem,2.75vw,3.3rem);letter-spacing:.15em;line-height:1.12}
+.zy166-filmcap span{font-size:clamp(.7rem,.9vw,1rem);letter-spacing:.1em;color:#e6d5b4}
+.zy166-cast{position:absolute;left:28%;right:4%;top:7%;bottom:16%;display:flex;justify-content:center;align-items:flex-end}
+.zy166-portrait{width:min(34%,360px);height:84%;object-fit:cover;object-position:center 23%;margin-inline:-2%;filter:brightness(.55) saturate(.75);opacity:1;transition:filter .25s,transform .25s}
+.zy166-portrait.on{filter:brightness(1.06) saturate(.99) drop-shadow(0 5px 20px #000);opacity:1;transform:translateY(-3%) scale(1.06);z-index:1}
+.zy166-script{position:absolute;z-index:3;bottom:5%;left:5%;right:5%;min-height:140px;display:grid;gap:10px;box-sizing:border-box;padding:19px clamp(16px,3.1vw,48px) 17px;background:linear-gradient(103deg,#392618f7,#18241df9 66%);border:1px solid #ccaa69;box-shadow:0 12px 30px #000a,inset 0 0 0 4px #e0bf8024;border-left:4px solid #a44e37}
+.zy166-speaker{display:flex;align-items:center;gap:.8em;flex-wrap:wrap;font-size:clamp(.85rem,1.22vw,1.2rem);color:#ffdfa2}
+.zy166-speaker strong{letter-spacing:.13em}
+.zy166-speaker em{font-style:normal;font-size:.71em;color:#d4b788;border-left:1px solid #c1a272;padding-inline-start:.7em}
+.zy166-line{font-size:clamp(1rem,1.35vw,1.6rem);line-height:1.72;margin:0;text-wrap:pretty;max-width:48em}
+.zy166-actions{display:flex;justify-content:flex-end;gap:10px;align-items:center;flex-wrap:wrap}
+.zy166-step{margin-right:auto;letter-spacing:.14em;font-size:.8rem;color:#d7b77a}
+.zy166-archive{width:min(440px,90vw);box-shadow:0 18px 90px #000;padding:24px;display:none}
+.zy166-archive[open]{display:grid;gap:10px}.zy166-archive h2,.zy166-archive p{margin:.15em 0}.zy166-archive small{color:#e5c085;letter-spacing:.13em}
+#app .zy166-history{margin-top:1em;border-left:4px solid #903e28;background:#262f24;padding:.9em 1em;color:#fff1d3}
+#app .zy166-history :is(h3,p){margin:.32em 0;color:#fff1d3}
+@media(max-height:800px) and (min-width:701px){#app .zy166-dock{top:111px}.zy166-cinema{height:91dvh}.zy166-script{min-height:116px;padding-top:12px;padding-bottom:12px}.zy166-line{line-height:1.55}}
+@media(max-width:700px){
+ #app .zy166-dock{left:10px;top:102px;max-width:min(265px,calc(100vw - 30px));padding:8px 10px;gap:3px 6px}
+ #app .zy166-dockcopy strong{font-size:1rem}#app .zy166-dockcopy small{font-size:.6rem}
+ #app .zy166-dockcopy span{font-size:.7rem}#app .zy166-dock button{font-size:.72rem;min-height:30px;padding:5px 6px}
+ #app [data-mode=room] .zy166-dock{top:auto;bottom:7px;left:8px;max-width:calc(100vw - 16px)}
+ .zy166-cinema{width:96vw;height:min(720px,94dvh)}
+ .zy166-filmhead{top:5%;left:6%;right:6%;gap:9px}.zy166-filmcap small{font-size:.63rem;letter-spacing:.12em}
+ .zy166-close{font-size:.73rem;white-space:nowrap}
+ .zy166-cast{left:1%;right:1%;top:17%;bottom:27%}
+ .zy166-portrait{width:43%;height:90%}
+ .zy166-script{bottom:5%;left:5%;right:5%;padding:12px 13px;gap:7px}
+ .zy166-line{font-size:1rem;line-height:1.62}.zy166-actions button{font-size:.86rem;min-height:36px}
+}
+@media(prefers-reduced-motion:reduce){.zy166-portrait,.zy166-cinema button,#app .zy166-dock button{transition:none}}
+/* Keep the separate season shortcut clear of the chapter panel. */
+#app [data-mode=town] .zy166-dock{top:clamp(162px,17vh,204px)}
+@media(max-height:800px) and (min-width:701px){#app [data-mode=town] .zy166-dock{top:143px}}
+@media(max-width:700px){#app [data-mode=town] .zy166-dock{top:131px}}
+#app [data-zy166-lead=true]{outline:2px solid #ebc378;outline-offset:-3px;box-shadow:inset 0 0 16px #c0853c55}
+#app [data-zy166-lead=true] strong{color:#fff0b5}
+.zy166-portrait{min-width:0;flex-shrink:1}
+@media(max-width:700px){.zy166-cinema[data-zy166-scene="3"] .zy166-portrait{width:34%}}
+
+.zy166-cinema[data-zy166-group=true] .zy166-portrait{filter:brightness(.96);opacity:1}
+#app .ledger-sheet .zy166-history h3{color:#ffdfa2!important}
+.zy166-seal{color:#ffdfa2;letter-spacing:.16em;box-shadow:inset 0 0 0 1px #cf9a5488;background:#632d23;padding:.4em .65em;border:1px solid #c89251;font-family:inherit}
 </style></head>
-<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=165&rev=1"></script></body></html>
+<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=166&rev=2"></script></body></html>
