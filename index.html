@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V167　朱印與無旗車</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=167&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
+<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V168　弘農渡雪</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=168&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
 .shell64-player .zy-date-row155 #date{white-space:nowrap;min-width:0}
 @media(max-width:520px){
 #app .shell64-player .shell64-identity>.zy-date-row155{display:grid;grid-template-columns:minmax(0,1fr);gap:.12rem;align-items:start;line-height:1.22}
@@ -199,5 +199,54 @@ body:has(.route49-card,.route144-confirm) #app .zy166-dock{display:none!importan
 #dialogs .zy167-affinity-meter i.lit{background:#ffdfa2}
 #app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64[data-zy167-lead=true]{color:#fff5dc;background:#47261c;border-color:#ecca85}
 #app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64[data-zy167-lead=true]::after{content:"立傳";color:#ffdfa2;margin-left:auto;font-size:.65rem;white-space:nowrap}
+</style><style id="zy168-draft">/* V168 private: extend the warm lacquer and gilt of the seven wards
+   to the start and atlas without moving or duplicating native controls. */
+:root{--zy168-lacquer:#17110e;--zy168-ink:#121b18;--zy168-brass:#ad8855;--zy168-bone:#f8e8ce;--zy168-faint:#e5cfaa}
+#app .hero-type{isolation:isolate;border-inline-start:2px solid var(--zy168-brass);padding-inline-start:clamp(16px,2.4vw,42px)}
+#app .hero-type:before{content:"";position:absolute;z-index:-1;inset:-18px -14px -18px -3px;pointer-events:none;background:linear-gradient(90deg,#15100df5,#15100dd9 58%,transparent);border-top:1px solid #b08c585e;border-bottom:1px solid #b08c583d}
+#app .hero-type :is(.kicker,.rule,.title49-sub,p){color:var(--zy168-bone);text-shadow:0 2px 4px #0d0806}
+#app .hero-type .rule{letter-spacing:.14em}
+#app .start-actions .large{min-height:44px}
+#app .start-actions .glass{background:#262019;color:#f8e8ce;border:1px solid #ae8d5f}
+#app .start-actions .text-btn{color:#f8e8ce}
+.v39-select .v39-options article{border:1px solid #ad8855;border-radius:3px;box-shadow:inset 0 0 0 3px #201710,0 12px 24px #0e09064d}
+.v39-select .v39-options article>div{background:linear-gradient(105deg,#15100dfb,#15100de0 75%,#15100dc9);color:#f8e8ce}
+.v39-select .v39-options article>div :is(h3,p,small){color:#f8e8ce}
+:is(.v39-options,.hero45-switch,.start-actions,.shell64-world-pocket,.world40) :is(button,summary):focus-visible{outline:2px solid #ffdc94;outline-offset:3px}
+#app [data-atlas65] .shell64-pocket-card{background:#18120f;color:#f8e8ce;border:1px solid #ad8855;border-top:3px solid #944329;box-shadow:inset 0 0 0 3px #795d362f,0 14px 32px #0b0806a3}
+#app [data-atlas65] :is(h2,h3,p,footer,.a65-heading small){color:#f8e8ce}
+#app [data-atlas65] .a65-heading{border-bottom:1px solid #ab825668;margin-bottom:12px;padding-bottom:9px}
+#app [data-atlas65] .shell64-seam{background:#201813;color:#f8e8ce;border:1px solid #ad8855}
+@media(max-width:600px){
+ #app .hero-type:before{inset:-8px -4px -10px -2px;background:linear-gradient(110deg,#15100df7,#15100de8 70%,#15100dac)}
+ #app .hero-type{padding-inline-start:12px}
+ #app .hero-type .rule{letter-spacing:.05em}
+ #app [data-atlas65] .shell64-pocket-card{max-width:calc(100vw - 24px)}
+}
+/* The travel chrome uses the same pigments as the story, not the paper ledger.
+   Restrict to existing HUD/route surfaces, leaving the map and its hit zones alone. */
+#app .game:has(.world40) .shell64-player,
+#app .game:has(.world40) :is(.shell64-wheel,.shell64-menu-body,.shell64-goal-body),
+#app [data-atlas65] .shell64-pocket-card,
+.route49-card,.route144-confirm{
+ background:#18120fee!important;color:#f8e8ce!important;
+ border-color:#ae8756!important;
+}
+#app .game:has(.world40) .shell64-player :is(b,strong,small,span,#date,.shell64-here),
+#app .game:has(.world40) :is(.shell64-wheel,.shell64-goal-body) :is(button,h2,h3,small,span),
+#app [data-atlas65] :is(h2,h3,p,footer,.a65-heading small,.a65-heading span),
+.route49-card :is(h2,h3,p,small),.route144-confirm :is(h2,h3,p,small){
+ color:#f8e8ce!important;
+}
+.route49-card button.plain,.route144-confirm button.plain{
+ background:#251a13!important;color:#f8e8ce!important;border-color:#ae8756!important;
+}
+.zy168-cinema .zy166-cast{left:27%;right:4%;gap:clamp(0px,.7vw,16px)}
+.zy168-cinema.zy166-cinema .zy166-portrait{width:32%;margin-inline:0}
+@media(max-width:600px){.zy168-cinema .zy166-cast{left:2%;right:2%;gap:0}.zy168-cinema.zy166-cinema .zy166-portrait{width:33%;height:84%}}
+/* Journey controls take precedence over the optional story rail. The rail is
+   offered in town; the atlas remains touchable even when a city flag lies
+   underneath the previous town rail's position. */
+@media(max-width:600px){#app[data-screen="world"] .zy166-dock{display:none!important}}
 </style></head>
-<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=167&rev=1"></script></body></html>
+<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=168&rev=1"></script></body></html>
