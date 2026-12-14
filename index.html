@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V166　陳留起風</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=166&rev=2"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
+<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V167　朱印與無旗車</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=167&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
 .shell64-player .zy-date-row155 #date{white-space:nowrap;min-width:0}
 @media(max-width:520px){
 #app .shell64-player .shell64-identity>.zy-date-row155{display:grid;grid-template-columns:minmax(0,1fr);gap:.12rem;align-items:start;line-height:1.22}
@@ -116,5 +116,88 @@
 .zy166-cinema[data-zy166-group=true] .zy166-portrait{filter:brightness(.96);opacity:1}
 #app .ledger-sheet .zy166-history h3{color:#ffdfa2!important}
 .zy166-seal{color:#ffdfa2;letter-spacing:.16em;box-shadow:inset 0 0 0 1px #cf9a5488;background:#632d23;padding:.4em .65em;border:1px solid #c89251;font-family:inherit}
+</style><style id="zy167-style">/* 漆金行卷 · V167 城內與私邸。原有行動及畫面退回鍵照常。 */
+:root{--z167-ink:#17251f;--z167-black:#111a17;--z167-paper:#fff0cd;--z167-gold:#ffdfa2;--z167-edge:#b39862}
+#app .t64-town[data-town-desk] .zy167-town-rail{
+ background:linear-gradient(138deg,#302119,#1b261f 46%,#131d18);
+ border:1px solid var(--z167-edge);border-left:4px solid #9b4c3b;
+ box-shadow:0 16px 48px #070e09a8,inset 0 0 0 3px #cfac691e;
+ padding:12px;color:var(--z167-paper);
+}
+.zy167-wardhead{display:flex;justify-content:space-between;align-items:baseline;padding:0 4px 8px;gap:10px}
+.zy167-wardhead small{color:var(--z167-gold);letter-spacing:.19em;font:.68rem var(--z166-serif)}
+.zy167-wardhead strong{font:600 1.03rem var(--z166-serif);letter-spacing:.13em;color:var(--z167-paper)}
+#app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64{
+ color:var(--z167-paper);background:linear-gradient(115deg,#272b21,#17251f 72%);
+ border-color:#937b50;box-shadow:inset 0 0 0 2px #c0a0691a;
+}
+#app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64:is(:hover,:focus-visible,[data-zy166-lead]){
+ background:linear-gradient(115deg,#552e23,#34211a);border-color:#deb87a;color:#fff5dc
+}
+#app .zy167-town-rail .t64-guest{opacity:1;border-color:#d1ad72;background:#17251f}
+#dialogs .r123-meeting-shell [data-zy167-meet] .m64-cast .m64-person{opacity:1;filter:brightness(.66) saturate(.82)}
+#dialogs .r123-meeting-shell [data-zy167-meet] .m64-cast [data-stage-active64=true]{filter:brightness(1.04)}
+#dialogs .r123-meeting-shell [data-zy167-meet] .r129-bond{background:#18251d;color:#fff0cd;border-color:var(--z167-edge)}
+#dialogs .r123-meeting-shell [data-zy167-meet] .r129-bond :is(b,span,small){color:#ffdfa2}
+#dialogs .r123-meeting-shell .zy167-act{
+ left:auto;right:4%;bottom:32%;width:clamp(180px,17vw,310px);max-width:26%;max-height:63%;
+ grid-template-columns:minmax(0,1fr);gap:3px;padding:10px 12px;
+ border:1px solid var(--z167-edge);border-right:4px solid #984736;
+ background:linear-gradient(135deg,#302119,#17251f 65%);box-shadow:0 12px 29px #0a100db5,inset 0 0 0 3px #e7be7322
+}
+#dialogs .r123-meeting-shell .zy167-act .zy167-actheading{
+ color:var(--z167-gold);font:600 .72rem var(--z166-serif);letter-spacing:.12em;padding:6px 3px 2px;border-bottom:1px solid #90764c
+}
+#dialogs .r123-meeting-shell .zy167-act>button,#dialogs .r123-meeting-shell .zy167-act>div>button{
+ color:var(--z167-paper);min-height:32px;justify-content:flex-start;text-align:left;padding:.34em .65em;
+ background:#17251f;border-color:#9f8656;box-shadow:none;font-size:clamp(.78rem,1vw,1.04rem)
+}
+#dialogs .r123-meeting-shell .zy167-act>button:disabled{color:#ead7b1;background:#322c24}
+#dialogs .r123-meeting-shell .zy167-act button:not(:disabled):is(:hover,:focus-visible){background:#4c2a20;color:#fff1d0;border-color:var(--z167-gold)}
+@media(max-height:800px) and (min-width:701px){
+ #dialogs .r123-meeting-shell .zy167-act{bottom:29%;gap:2px;padding:5px 8px}
+ #dialogs .r123-meeting-shell .zy167-act>button{min-height:27px}
+ #dialogs .r123-meeting-shell .zy167-act .zy167-actheading{padding:3px 2px 1px}
+}
+@media(max-width:700px){
+ #app .t64-town[data-town-desk] .zy167-town-rail{padding:5px 6px}
+ .zy167-wardhead{padding:0 2px 4px}.zy167-wardhead strong{font-size:.78rem}
+ #dialogs .r123-meeting-shell .zy167-act{
+  left:4%;right:4%;bottom:26%;width:92%;max-width:92%;max-height:34%;box-sizing:border-box;
+  padding:5px 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px
+ }
+ #dialogs .r123-meeting-shell .zy167-act[hidden]{display:none}
+ #dialogs .r123-meeting-shell .zy167-act .zy167-actheading{grid-column:1/-1;padding:3px 2px 1px;font-size:.65rem}
+ #dialogs .r123-meeting-shell .zy167-act>button,#dialogs .r123-meeting-shell .zy167-act>div>button{justify-content:center;text-align:center;min-height:28px;font-size:.72rem;padding:.22em}
+}
+#app .zy167-chapter-entry{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:5px 7px;border-top:1px solid #927643;padding-top:6px}
+#app .zy167-chapter-entry small{flex-basis:100%;color:#ffdfa2}
+#app .zy167-history{margin-top:.8em;border-top:1px solid #c9a570;padding-top:.6em}
+#app .ledger-sheet .zy167-history h3{color:#ffdfa2!important}
+.zy167-parley .zy166-actions button{min-width:clamp(44px,8vw,108px)}
+#app [data-mode=room] .zy166-dock[data-zy167-ready=true]{display:grid}
+#app [data-mode=room] .zy166-dock[data-zy167-ready=true]>.zy166-dockcopy{display:none}
+#app [data-mode=room] .zy166-dock[data-zy167-ready=true]>.zy166-book{display:none}
+.zy167-parley-rule{flex:1 1 100%;color:#ffdfa2;font-size:.74rem}
+@media(min-width:701px){
+ #dialogs .r123-meeting-shell .zy167-act{
+  left:50%;right:auto;transform:translateX(-50%);bottom:23%;width:min(60%,780px);max-width:none;
+  grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto repeat(4,minmax(28px,auto));column-gap:9px
+ }
+ #dialogs .r123-meeting-shell .zy167-act>*{grid-column:var(--zyn-col);grid-row:var(--zyn-row)}
+}
+#app .r122-front>.zy167-chapter-entry {position:relative;z-index:2;margin:0 0 8px;padding:7px 10px;background:#18251e;color:#fff0cd;border:1px solid #b39862;box-sizing:border-box;justify-content:space-between}
+#app .r122-front>.zy167-chapter-entry>small{flex:1 1 45%;font-size:.78rem;line-height:1.28}
+#app .r122-front>.zy167-chapter-entry>.zy166-open{color:#fff0cd;background:#45241c;border:1px solid #ca9e57;padding:6px 10px;min-height:32px;border-radius:2px}
+/* Do not let a chapter guide intercept a route sheet while departure is staged (including touch). */
+body:has(.route49-card,.route144-confirm) #app .zy166-dock{display:none!important}
+#dialogs .r123-meeting-shell [data-zy167-meet] .m64-place .r129-bond{display:none}
+#dialogs .zy167-affinity{display:flex;align-items:center;gap:.35rem;margin-top:.34em;padding:.21em .36em;color:#ffdfa2;background:#18251d;border:1px solid #a88a58;font:600 clamp(.7rem,.9vw,.86rem) var(--z166-serif);white-space:nowrap}
+#dialogs .zy167-affinity small,#dialogs .zy167-affinity b{color:#ffdfa2}
+#dialogs .zy167-affinity-meter{display:flex;gap:2px;align-items:center}
+#dialogs .zy167-affinity-meter i{width:.34em;height:.34em;rotate:45deg;background:#18251d;border:1px solid #d5b16e}
+#dialogs .zy167-affinity-meter i.lit{background:#ffdfa2}
+#app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64[data-zy167-lead=true]{color:#fff5dc;background:#47261c;border-color:#ecca85}
+#app .t64-town[data-town-desk] .zy167-town-rail .t64-sign64[data-zy167-lead=true]::after{content:"立傳";color:#ffdfa2;margin-left:auto;font-size:.65rem;white-space:nowrap}
 </style></head>
-<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=166&rev=2"></script></body></html>
+<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=167&rev=1"></script></body></html>
