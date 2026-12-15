@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V168　弘農渡雪</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=168&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
+<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V169　初平引路</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=169&rev=6"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
 .shell64-player .zy-date-row155 #date{white-space:nowrap;min-width:0}
 @media(max-width:520px){
 #app .shell64-player .shell64-identity>.zy-date-row155{display:grid;grid-template-columns:minmax(0,1fr);gap:.12rem;align-items:start;line-height:1.22}
@@ -248,5 +248,34 @@ body:has(.route49-card,.route144-confirm) #app .zy166-dock{display:none!importan
    offered in town; the atlas remains touchable even when a city flag lies
    underneath the previous town rail's position. */
 @media(max-width:600px){#app[data-screen="world"] .zy166-dock{display:none!important}}
+</style><style id="zy169-scope">[data-zy169="active"] .zy166-dock,[data-zy169="active"] .r122-front > .zy167-chapter-entry {display:none}
+.zy169-guide{position:fixed;right:18px;bottom:18px;z-index:18;max-width:min(430px,calc(100vw - 36px));color:#fff0c7;background:#211810;border:1px solid #a57743;border-radius:9px;box-shadow:0 4px 20px #0007}
+.zy169-guide summary{padding:7px 12px;color:#ffdc93;cursor:pointer}
+.zy169-guidebody{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:6px 10px 9px}
+.zy169-guidebody span{flex:1 0 100%}
+.zy169-guide button,.zy169-skip{min-height:30px;padding:3px 8px;background:#30201a;color:#ffe6b7;border:1px solid #996f46;border-radius:5px}
+[data-action="facility"][data-zy169-badge]{position:relative}
+[data-zy169-badge]:after{content:attr(data-zy169-badge);position:absolute;inset:2px 3px auto auto;line-height:23px;text-align:center;min-width:23px;background:#8a3023;color:#fff1b6;border:1px solid #edbb64;border-radius:50%;box-shadow:0 0 8px #d4924a;pointer-events:none;animation:zy169pulse 2s ease-in-out infinite}
+@keyframes zy169pulse{50%{box-shadow:0 0 16px 4px #d4924a94}}
+@media(prefers-reduced-motion:reduce){[data-zy169-badge]:after{animation:none}}
+@media(max-width:600px){.zy169-guide{right:8px;bottom:62px;max-width:calc(100vw - 16px)}}
+.zy169-archive{color:#f7e1ad;background:#201811}
+ .r122-front[data-r122-site="inn"],.r122-front[data-r122-site="market"],.r122-front[data-r122-site="office"]{background-color:#201811}
+.r122-front:is([data-r122-site="inn"],[data-r122-site="market"],[data-r122-site="office"]) :is(h1,h2,h3){color:#ffe2a5;background-color:#201811}
+.zy166-cinema .zy166-portrait{opacity:1}
+.zy166-actions [hidden]{display:none!important}
+[data-r126-meeting] .m64-place p.zy169-echo{background:#211810;color:#f8e8ce!important;font-size:.9em;padding:6px 9px;margin:6px 0;border-left:2px solid #9a6f42}
+
+.map40-pin[data-zy169-badge]:after{inset:-8px -12px auto auto;z-index:2}
+body:has(.route144-confirm) .zy169-guide{visibility:hidden}
+.game[data-zy169="active"] .zy166-dock,.game[data-zy169="active"] .r122-front > .zy167-chapter-entry{display:none!important}
+.game[data-mode="room"][data-zy169="active"] .zy169-guide{display:none}
+.game[data-zy169-view="town"] .zy169-guide{left:26px;right:auto;top:clamp(165px,19.5vh,213px);bottom:auto;width:min(320px,31vw);padding:0 2px}
+.game[data-zy169-view="world"] .zy169-guide{left:50%;right:auto;top:10px;bottom:auto;transform:translateX(-50%);min-width:210px;width:max-content;max-width:min(320px,27vw)}
+.game[data-zy169-view="town"] [data-action="facility"][data-zy169-badge]:after{inset:3px 45px auto auto;line-height:20px;min-width:20px}
+@media(max-width:600px){
+ .game[data-zy169-view="town"] .zy169-guide{top:140px;left:9px;width:min(270px,calc(100vw - 18px))}
+ .game[data-zy169-view="world"] .zy169-guide{top:96px;left:9px;transform:none;width:max-content;min-width:0;max-width:min(275px,calc(100vw - 18px))}
+}
 </style></head>
-<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=168&rev=1"></script></body></html>
+<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=169&rev=6"></script></body></html>
