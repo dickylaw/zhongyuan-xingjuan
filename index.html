@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V174　立身之戰</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=174&rev=1"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
+<html lang="zh-Hant-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111e1a"><title>三國生涯模擬｜中原行卷 V175　名動中原</title><link rel="stylesheet" href="./style.css?edition=143"><link rel="stylesheet" href="./scene.css?edition=143"><script defer src="./scene.js?edition=175&rev=2"></script><link rel="stylesheet" href="./duhuo-ui.css?rev=1"><script defer src="./duhuo-ui.js?rev=1"></script><link rel="stylesheet" href="./trade-desk.css?rev=1"><script defer src="./trade-desk.js?edition=148"></script><script defer src="./room-desk.js?rev=1"></script><link rel="stylesheet" href="./town-desk.css?rev=2"><script defer src="./town-desk.js?rev=2"></script><link rel="stylesheet" href="./route-desk.css?rev=2"><script defer src="./route-desk.js?edition=148"></script><link rel="stylesheet" href="./career-desk.css?rev=1"><script defer src="./career-desk.js?rev=1"></script><link rel="stylesheet" href="./battle-desk.css?edition=146&amp;rev=2"><script defer src="./battle-desk.js?edition=146&amp;rev=2"></script><link rel="stylesheet" href="./secondary-desk.css?edition=148&amp;rev=1"><style id="zy-hud155">
 .shell64-player .zy-date-row155 #date{white-space:nowrap;min-width:0}
 @media(max-width:520px){
 #app .shell64-player .shell64-identity>.zy-date-row155{display:grid;grid-template-columns:minmax(0,1fr);gap:.12rem;align-items:start;line-height:1.22}
@@ -350,5 +350,45 @@ body:has(.route144-confirm) .zy169-guide{visibility:hidden}
 .zy174-episode .zy166-actions .zy166-primary:has(.zy173-route-aim){display:grid;grid-template-columns:minmax(0,1fr);gap:.23rem;justify-items:start;text-align:left;min-width:0;white-space:normal}
 .zy174-episode .zy166-actions .zy166-primary:has(.zy173-route-aim) small{display:block;margin:0;white-space:normal}
 @media(max-width:660px){.zy174-episode .zy166-actions .zy166-primary:has(.zy173-route-aim){width:100%}}
+</style><style id="zy175-ui">.zy175-month,.zy175-month :is(p,h2,small){color:#f8e8ce!important;background:#211810!important}
+.zy175-episode .zy173-awarded{color:#ffda9c!important}
+.zy175-spar-curtain{position:absolute;inset:0;z-index:50;display:grid;place-items:center;background:#211810;color:#f8e8ce;font:600 clamp(16px,2vw,26px)/1.4 serif;letter-spacing:.13em}
+[data-zy175-spar-reveal=covered]>.sk-shell{visibility:hidden;pointer-events:none}
+[data-zy175-spar-reveal=covered]>.sk-shell *{visibility:hidden!important}
+[data-zy175-spar-reveal=shown]>.zy175-spar-curtain,[data-zy175-spar-reveal=fallback]>.zy175-spar-curtain{display:none}
+/* Narrow screens use portrait staging rather than shrinking a 16:9 panel. */
+@media(max-width:640px){
+ #dialogs .veil>.dialog.paper.d31-shell:has(.d31-stage[data-study53]){
+  width:calc(100vw - 20px);height:min(calc(100dvh - 24px),max(84dvh,565px),760px);max-height:none;overflow:auto;overscroll-behavior:contain
+ }
+ #dialogs .d31-stage[data-study53]{height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(172px,1fr) auto}
+ #dialogs .d31-stage[data-study53] header{flex-wrap:wrap;gap:6px;padding:8px 10px}
+ #dialogs .d31-stage[data-study53] header>div{min-width:0}
+ #dialogs .d31-stage .d31-ctl{gap:6px;flex-wrap:wrap;justify-content:flex-end}
+ #dialogs .d31-stage .d31-sub{white-space:normal;min-height:38px;padding:4px 8px;font-size:13px}
+ #dialogs .d31-stage[data-study53] .d31-side{top:8px;width:42%;box-sizing:border-box;padding:4px 6px}
+ #dialogs .d31-stage .d31-side.left{left:8px}
+ #dialogs .d31-stage .d31-side.right{right:8px}
+ #dialogs .d31-stage[data-study53] .d31-portrait{width:43%;height:85%;bottom:-1%}
+ #dialogs .d31-stage[data-study53] .d31-speech{left:5%;width:90%;bottom:3%;padding:5px 8px}
+ #dialogs .d31-stage .d31-speech h3{font-size:16px}
+ #dialogs .d31-stage[data-study53] .d31-desk{min-width:0;padding:6px 9px}
+ #dialogs .d31-stage .d31-question{display:grid;grid-template-columns:minmax(0,1fr);gap:3px}
+ #dialogs .d31-stage .d31-record{text-align:left;display:flex;flex-wrap:wrap;gap:3px 6px;align-items:center}
+ #dialogs .d31-stage .d31-record ol{min-width:0;flex-wrap:wrap;gap:3px}
+ #dialogs .d31-stage .d31-record li{white-space:nowrap;padding:1px 2px;font-size:10px}
+ #dialogs .d31-stage[data-study53] .d31-hand{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ #dialogs .d31-stage[data-study53] .d31-card{display:grid;grid-template-columns:24px minmax(0,1fr);gap:5px;align-items:center;min-height:57px;padding:5px 11px 5px 4px}
+ #dialogs .d31-stage .d31-card i{font-size:16px;padding:1px;text-align:center}
+ #dialogs .d31-stage .d31-card span{min-width:0;gap:2px;overflow-wrap:anywhere}
+ #dialogs .d31-stage .d31-card small{font-size:11px;line-height:1.25}
+ #dialogs .d31-stage .d31-card b{font-size:14px;line-height:1.2}
+ #dialogs .d31-stage .d31-card kbd{right:3px;font-size:9px}
+ #dialogs .d31-stage .d31-desk footer,#dialogs .d31-stage .d31-result{flex-wrap:wrap;gap:3px 7px;overflow-wrap:anywhere}
+}
+@media(max-width:640px){
+ /* Card text already explains each action. Floating focus hints can cover a different card. */
+ body:has(#dialogs .d31-shell [data-study53="debate"]) .cp64-note[role="tooltip"]{display:none!important}
+}
 </style></head>
-<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=174&rev=1"></script></body></html>
+<body><main id="app" aria-label="三國生涯模擬"></main><div id="dialogs"></div><div id="toasts" aria-live="polite" role="status"></div><input type="file" id="save-file" accept=".json,application/json" hidden><input type="file" id="backup47-file" accept=".json,application/json" hidden><noscript>請在瀏覽器開啟 JavaScript 後再展卷。</noscript><script defer src="./app.js?edition=175&rev=2"></script></body></html>
